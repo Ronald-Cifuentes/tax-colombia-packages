@@ -1,0 +1,181 @@
+{
+  "kind": "invoice",
+  "template": {
+    "number": 3,
+    "receipt": false,
+    "own_stylesheet": true
+  },
+  "prefix": "SETP",
+  "number": "990000108",
+  "date": "2026-12-11",
+  "time": "10:15:30",
+  "issuer": {
+    "company": {
+      "name": "ORACLE TEST SAS",
+      "identification_number": "900123456",
+      "dv": "8",
+      "regime": "Responsable de IVA",
+      "liabilities": "Agente de retención en el impuesto sobre las ventas",
+      "address": "CALLE 1 # 2-3",
+      "municipality": "Armenia",
+      "department": "Quindío",
+      "country": "Colombia",
+      "colombian": true,
+      "phone": "3001234567",
+      "email": "oracle@example.com"
+    },
+    "establishment": {
+      "name": null,
+      "address": null,
+      "municipality": null,
+      "department": null,
+      "phone": null,
+      "email": null
+    },
+    "economic_activity": null,
+    "vat_responsibility": null,
+    "identification_type": null,
+    "ica_rate": null,
+    "special_economic_zone": null
+  },
+  "counterparty": {
+    "name": "CLIENTE DEMO S.A.S.",
+    "identification_number": "900765432",
+    "dv": "6",
+    "regime": "Responsable de IVA",
+    "liabilities": "Agente de retención en el impuesto sobre las ventas",
+    "address": "CRA 45 # 10-20",
+    "municipality": "Armenia",
+    "department": "Quindío",
+    "country": "Colombia",
+    "colombian": true,
+    "phone": "3104567890",
+    "email": "cliente@example.com"
+  },
+  "payment_forms": [
+    {
+      "form": "Crédito",
+      "method": "Transferecia Crédito",
+      "duration_measure": "30",
+      "due_date": "2027-01-10"
+    }
+  ],
+  "lines": [
+    {
+      "code": "P-001",
+      "description": "PRODUCTO DE PRUEBA & <ESPECIAL>",
+      "notes": "Nota de linea",
+      "quantity": "2",
+      "unit_measure": "Unidad",
+      "line_extension_amount": "100000",
+      "price_amount": "50000",
+      "taxes": [
+        {
+          "tax_id": 1,
+          "name": "IVA",
+          "percent": "19",
+          "taxable_amount": "100000",
+          "tax_amount": "19000"
+        }
+      ],
+      "allowance_charges": [
+        {
+          "charge_indicator": false,
+          "reason": "DESCUENTO LINEA",
+          "amount": "0",
+          "base_amount": "100000"
+        }
+      ],
+      "lot_code": null,
+      "due_date": null,
+      "purchase_order_number": null
+    },
+    {
+      "code": "S-002",
+      "description": "SERVICIO ADICIONAL",
+      "notes": null,
+      "quantity": "1",
+      "unit_measure": "Unidad",
+      "line_extension_amount": "5000",
+      "price_amount": "5000",
+      "taxes": [
+        {
+          "tax_id": 1,
+          "name": "IVA",
+          "percent": "19",
+          "taxable_amount": "5000",
+          "tax_amount": "950"
+        }
+      ],
+      "allowance_charges": [],
+      "lot_code": null,
+      "due_date": null,
+      "purchase_order_number": null
+    }
+  ],
+  "taxes": [
+    {
+      "tax_id": 1,
+      "name": "IVA",
+      "taxable_amount": "105000",
+      "percent": "19",
+      "per_unit_amount": null,
+      "base_unit_measure": null,
+      "tax_amount": "19950"
+    }
+  ],
+  "withholdings": [
+    {
+      "tax_id": 6,
+      "name": "ReteRenta",
+      "taxable_amount": "105000",
+      "percent": "2.5",
+      "per_unit_amount": null,
+      "base_unit_measure": null,
+      "tax_amount": "2625"
+    }
+  ],
+  "allowance_charges": [
+    {
+      "charge_indicator": false,
+      "reason": "DESCUENTO GENERAL",
+      "amount": "5000",
+      "base_amount": "105000"
+    }
+  ],
+  "totals": {
+    "line_extension_amount": "105000",
+    "allowance_total_amount": "5000",
+    "charge_total_amount": "0",
+    "payable_amount": "119950"
+  },
+  "previous_balance": null,
+  "billing_reference": null,
+  "order_reference": {
+    "id": "OC-77",
+    "issue_date": "2026-12-01"
+  },
+  "unique_code": "4b9bc4bbc196e4502eb94dd301997afa6c12ce59b23f59c3cc9676a70a4b022e7f2b5d39ab50ef493ee70eb8f8ca7f46",
+  "qr_text": "https://catalogo-vpfe-hab.dian.gov.co/document/searchqr?documentkey=4b9bc4bbc196e4502eb94dd301997afa6c12ce59b23f59c3cc9676a70a4b022e7f2b5d39ab50ef493ee70eb8f8ca7f46",
+  "resolution": {
+    "number": "18760000001",
+    "date": "2019-01-19",
+    "prefix": "SETP",
+    "from": "990000000",
+    "to": "995000000",
+    "valid_from": "2019-01-19",
+    "valid_to": "2030-01-19"
+  },
+  "notes": "Factura de prueba | con nota\nmultilinea",
+  "head_note": null,
+  "foot_note": null,
+  "seller_name": null,
+  "currency": null,
+  "account_number": null,
+  "bank_accounts": [],
+  "payment_confirmation": false,
+  "export": null,
+  "event": null,
+  "point_of_sale": null,
+  "payroll": null
+}

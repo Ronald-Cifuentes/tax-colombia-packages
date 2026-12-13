@@ -1,0 +1,1 @@
+<root xmlns="urn:root" xmlns:a="urn:a" xmlns:unused="urn:unused" xml:lang="es" xml:space="default"><a:wrap xmlns:b="urn:b" xml:base="http://example.com/base/" xml:space="preserve"><a:target Id="target" z="2" xml:base="relative/" b:x="1"><inner xmlns="">text<b:deep Id="deep" b:y="3"></b:deep></inner><a:same></a:same></a:target></a:wrap></root>

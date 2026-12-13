@@ -1,0 +1,2 @@
+<doc attr="tab&#9;lf&#10;cr&#13;quot&quot;apos&apos;lt&lt;gt&gt;amp&amp;" literal="a	b
+c" single='with "double" quotes'>text &lt;tag&gt; &amp; &quot; &apos; &#xD; &#13; &#169; &#x20AC; &#x1F600; &#65;&#x42; > ]]&gt; 'single' "double"</doc>

@@ -1,0 +1,165 @@
+{
+  "kind": "debit-note",
+  "template": {
+    "number": 2,
+    "receipt": false,
+    "own_stylesheet": false
+  },
+  "prefix": "ND",
+  "number": "1",
+  "date": "2026-12-11",
+  "time": "15:30:00",
+  "issuer": {
+    "company": {
+      "name": "ORACLE TEST SAS",
+      "identification_number": "900123456",
+      "dv": "8",
+      "regime": "Responsable de IVA",
+      "liabilities": "Agente de retención en el impuesto sobre las ventas",
+      "address": "CALLE 1 # 2-3",
+      "municipality": "Armenia",
+      "department": "Quindío",
+      "country": "Colombia",
+      "colombian": true,
+      "phone": "3001234567",
+      "email": "oracle@example.com"
+    },
+    "establishment": {
+      "name": null,
+      "address": null,
+      "municipality": null,
+      "department": null,
+      "phone": null,
+      "email": null
+    },
+    "economic_activity": null,
+    "vat_responsibility": null,
+    "identification_type": null,
+    "ica_rate": null,
+    "special_economic_zone": null
+  },
+  "counterparty": {
+    "name": "CLIENTE DEMO S.A.S.",
+    "identification_number": "900765432",
+    "dv": "6",
+    "regime": "Responsable de IVA",
+    "liabilities": "Agente de retención en el impuesto sobre las ventas",
+    "address": "CRA 45 # 10-20",
+    "municipality": "Armenia",
+    "department": "Quindío",
+    "country": "Colombia",
+    "colombian": true,
+    "phone": "3104567890",
+    "email": "cliente@example.com"
+  },
+  "payment_forms": [
+    {
+      "form": "Contado",
+      "method": "Efectivo",
+      "duration_measure": null,
+      "due_date": null
+    }
+  ],
+  "lines": [
+    {
+      "code": "INT-1",
+      "description": "INTERESES",
+      "notes": null,
+      "quantity": "1",
+      "unit_measure": "Unidad",
+      "line_extension_amount": "10000",
+      "price_amount": "10000",
+      "taxes": [
+        {
+          "tax_id": 1,
+          "name": "IVA",
+          "percent": "19",
+          "taxable_amount": "10000",
+          "tax_amount": "1900"
+        }
+      ],
+      "allowance_charges": [],
+      "lot_code": null,
+      "due_date": null,
+      "purchase_order_number": null
+    },
+    {
+      "code": "OBS-1",
+      "description": "OBSEQUIO",
+      "notes": null,
+      "quantity": "1",
+      "unit_measure": "Unidad",
+      "line_extension_amount": "0",
+      "price_amount": "2000",
+      "taxes": [
+        {
+          "tax_id": 1,
+          "name": "IVA",
+          "percent": "0",
+          "taxable_amount": "0",
+          "tax_amount": "0"
+        }
+      ],
+      "allowance_charges": [],
+      "lot_code": null,
+      "due_date": null,
+      "purchase_order_number": null
+    }
+  ],
+  "taxes": [
+    {
+      "tax_id": 1,
+      "name": "IVA",
+      "taxable_amount": "10000",
+      "percent": "19",
+      "per_unit_amount": null,
+      "base_unit_measure": null,
+      "tax_amount": "1900"
+    }
+  ],
+  "withholdings": [],
+  "allowance_charges": [
+    {
+      "charge_indicator": true,
+      "reason": "RECARGO",
+      "amount": "500",
+      "base_amount": "10000"
+    }
+  ],
+  "totals": {
+    "line_extension_amount": "10000",
+    "allowance_total_amount": null,
+    "charge_total_amount": "500",
+    "payable_amount": "12400"
+  },
+  "previous_balance": null,
+  "billing_reference": {
+    "number": "SETP990000001",
+    "unique_code": "af8eaffc8985ba3c76ed45c8ca6999b19486b00f191ec9c5fc61293aabb9a9ffd0b213e5c96e3e45542123714ebff359",
+    "issue_date": "2026-12-11"
+  },
+  "order_reference": null,
+  "unique_code": "10282a6a444ec758a62e745c1442b8531247fea10b38269b1a001e0cbc57e71020969f3a7604372be831eb83811a3f22",
+  "qr_text": "https://catalogo-vpfe-hab.dian.gov.co/document/searchqr?documentkey=10282a6a444ec758a62e745c1442b8531247fea10b38269b1a001e0cbc57e71020969f3a7604372be831eb83811a3f22",
+  "resolution": {
+    "number": "",
+    "date": "2019-01-19",
+    "prefix": "ND",
+    "from": "1",
+    "to": "1000",
+    "valid_from": "2019-01-19",
+    "valid_to": "2030-01-19"
+  },
+  "notes": "Intereses de mora",
+  "head_note": null,
+  "foot_note": null,
+  "seller_name": null,
+  "currency": null,
+  "account_number": null,
+  "bank_accounts": [],
+  "payment_confirmation": false,
+  "export": null,
+  "event": null,
+  "point_of_sale": null,
+  "payroll": null
+}

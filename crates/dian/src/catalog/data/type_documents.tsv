@@ -1,0 +1,27 @@
+id	name	code	cufe_algorithm	prefix
+1	Factura de Venta Nacional	01	CUFE-SHA384	fv
+2	Factura de Exportación	02	CUFE-SHA384	fv
+3	Factura de Contingencia	03	CUDE-SHA384	fv
+4	Nota Crédito	91	CUDE-SHA384	nc
+5	Nota Débito	92	CUDE-SHA384	nd
+6	ZIP			z
+7	AttachedDocument	89		at
+8	ApplicationResponse	88	CUDE-SHA384	ar
+9	Nomina Individual	1	CUNE-SHA384	ni
+10	Nomina Individual de Ajuste	2	CUNE-SHA384	na
+11	Documento Soporte Electrónico	05	CUDS-SHA384	dse
+12	Factura electrónica de Venta - tipo 04	04	CUFE-SHA384	fv
+13	Nota de Ajuste al Documento Soporte Electrónico	95	CUDS-SHA384	nds
+14	Eventos (ApplicationResponse)	96		
+15	Documento equivalente electrónico del tiquete de máquina registradora con sistema P.O.S.	20	CUDE-SHA384	pos
+16	Boleta de ingreso a cine	25	CUDE-SHA384	cin
+17	Boleta de ingreso a espectáculos públicos	27	CUDE-SHA384	esp
+18	Documento en juegos localizados y no localizados - relación diaria de control de ventas	32	CUDE-SHA384	jue
+19	Tiquete de transporte de pasajeros Terrestre	35	CUDE-SHA384	ttr
+20	Documento expedido para el cobro de peajes	40	CUDE-SHA384	pjs
+21	Extracto Expedido por Sociedades Financieras y Fondos	45	CUDE-SHA384	ext
+22	Tiquete de Billete de Transporte Aéreo de Pasajeros	50	CUDE-SHA384	tae
+23	Documento de Operación de Bolsa de Valores, Agropecuaria y de Otros Comodities	55	CUDE-SHA384	bls
+24	Documento Expedido para los Servicios Públicos y Domiciliarios	60	CUDE-SHA384	srv
+25	Nota de Ajuste de tipo debito al Documento Equivalente	93	CUDE-SHA384	ndq
+26	Nota de Ajuste de tipo crédito al Documento Equivalente	94	CUDE-SHA384	ncq

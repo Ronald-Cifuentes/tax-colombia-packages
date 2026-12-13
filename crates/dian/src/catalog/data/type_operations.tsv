@@ -1,0 +1,35 @@
+id	name	code
+4	Nota Débito para facturación electrónica V1 (Decreto 2242)	33
+5	Nota Débito sin referencia a facturas	32
+6	Nota Débito que referencia una factura electrónica	30
+7	Nota Crédito para facturación electrónica V1 (Decreto 2242)	23
+8	Nota Crédito sin referencia a facturas	22
+9	AIU	09
+10	Estandar	10
+11	Mandatos bienes	11
+12	Nota Crédito que referencia una factura electrónica	20
+13	Combustibles	01
+14	Emisor es Autorretenedor	02
+15	Excluidos y Exentos	03
+16	Exportación	04
+17	Genérica	05
+18	Genérica con pago anticipado	06
+19	Genérica con periodo de facturacion	07
+20	Consorcio	08
+21	Mandatos Servicios	12
+22	Cambiario	13
+23	Residente	10
+24	No Residente	11
+25	Notarios	14
+26	Compra Divisas	15
+27	Venta Divisas	16
+28	facturación Normal	601
+29	facturación en Sitio	602
+33	Estándar espectáculos públicos de las artes Escénicas	271
+34	Mandato espectáculos públicos de las artes Escénicas	272
+35	Estándar de otros espectáculos públicos	273
+36	Mandato de otros espectáculos públicos	274
+37	Reporte Diario	321
+38	Reporte Diario Final	322
+39	El comprobante de Liquidación de operaciones expedido por bolsa de valores	551
+40	El documento de operaciones de bolsa agropecuaria y de otros como Commodities.	552

@@ -1,0 +1,25 @@
+[package]
+name = "dian-signature"
+description = "XAdES-EPES enveloped signatures, Canonical XML 1.0, Exclusive XML Canonicalization and WS-Security for the Colombian DIAN"
+keywords = ["dian", "xades", "xmldsig", "c14n", "colombia"]
+categories = ["cryptography", "encoding"]
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true
+getrandom = { workspace = true, features = ["sys_rng"] }
+p12-keystore = "0.4.2"
+roxmltree.workspace = true
+rsa = { version = "0.10.0", default-features = false, features = ["std", "encoding", "pkcs1v15"] }
+sha2.workspace = true
+x509-cert = { version = "0.3.1", default-features = false }
+
+[dev-dependencies]
+dian-test-credentials.workspace = true
+
+[lints]
+workspace = true

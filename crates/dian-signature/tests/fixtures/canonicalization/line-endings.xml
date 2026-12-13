@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<doc a="x
+y"
+  b="1">first
+secondthird&#13;&#xA;fourth
+<inner>
+</inner>
+</doc>

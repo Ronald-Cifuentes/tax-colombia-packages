@@ -1,0 +1,118 @@
+{
+  "kind": "support-document-adjustment",
+  "template": {
+    "number": null,
+    "receipt": false,
+    "own_stylesheet": false
+  },
+  "prefix": "NAS",
+  "number": "709",
+  "date": "2026-12-11",
+  "time": "16:30:00",
+  "issuer": {
+    "company": {
+      "name": "ORACLE TEST SAS",
+      "identification_number": "900123456",
+      "dv": "8",
+      "regime": "Responsable de IVA",
+      "liabilities": "Agente de retención en el impuesto sobre las ventas",
+      "address": "CALLE 1 # 2-3",
+      "municipality": "Armenia",
+      "department": "Quindío",
+      "country": "Colombia",
+      "colombian": true,
+      "phone": "3001234567",
+      "email": "oracle@example.com"
+    },
+    "establishment": {
+      "name": null,
+      "address": null,
+      "municipality": null,
+      "department": null,
+      "phone": null,
+      "email": null
+    },
+    "economic_activity": null,
+    "vat_responsibility": null,
+    "identification_type": null,
+    "ica_rate": null,
+    "special_economic_zone": null
+  },
+  "counterparty": {
+    "name": "PROVEEDOR NO OBLIGADO",
+    "identification_number": "1094950123",
+    "dv": "6",
+    "regime": "No Responsable de IVA",
+    "liabilities": "No aplica – Otros",
+    "address": "VEREDA LA PAZ",
+    "municipality": "Armenia",
+    "department": "Quindío",
+    "country": "Colombia",
+    "colombian": true,
+    "phone": "3111111111",
+    "email": "proveedor@example.com"
+  },
+  "payment_forms": [
+    {
+      "form": "Contado",
+      "method": "Efectivo",
+      "duration_measure": null,
+      "due_date": null
+    }
+  ],
+  "lines": [
+    {
+      "code": "CAFE-1",
+      "description": "DEVOLUCION CAFE",
+      "notes": null,
+      "quantity": "1",
+      "unit_measure": "Unidad",
+      "line_extension_amount": "10000",
+      "price_amount": "10000",
+      "taxes": [],
+      "allowance_charges": [],
+      "lot_code": null,
+      "due_date": null,
+      "purchase_order_number": null
+    }
+  ],
+  "taxes": [],
+  "withholdings": [],
+  "allowance_charges": [],
+  "totals": {
+    "line_extension_amount": "10000",
+    "allowance_total_amount": null,
+    "charge_total_amount": null,
+    "payable_amount": "10000"
+  },
+  "previous_balance": null,
+  "billing_reference": {
+    "number": "SEDS984000001",
+    "unique_code": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "issue_date": "2026-12-11"
+  },
+  "order_reference": null,
+  "unique_code": "1b5b904cddc4e81cd7de7149103fc9fb58de13efc8d7617a54cc9a6b9bc20cb29e01af00b934a279eba2966164e5ec98",
+  "qr_text": "https://catalogo-vpfe-hab.dian.gov.co/document/searchqr?documentkey=1b5b904cddc4e81cd7de7149103fc9fb58de13efc8d7617a54cc9a6b9bc20cb29e01af00b934a279eba2966164e5ec98",
+  "resolution": {
+    "number": "",
+    "date": "2019-01-19",
+    "prefix": "NAS",
+    "from": "1",
+    "to": "1000",
+    "valid_from": "2019-01-19",
+    "valid_to": "2030-01-19"
+  },
+  "notes": null,
+  "head_note": null,
+  "foot_note": null,
+  "seller_name": "PROVEEDOR NO OBLIGADO",
+  "currency": null,
+  "account_number": null,
+  "bank_accounts": [],
+  "payment_confirmation": false,
+  "export": null,
+  "event": null,
+  "point_of_sale": null,
+  "payroll": null
+}

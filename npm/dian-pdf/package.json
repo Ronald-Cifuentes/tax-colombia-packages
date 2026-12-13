@@ -1,0 +1,35 @@
+{
+  "name": "dian-pdf",
+  "version": "0.1.0",
+  "description": "Graphic representation (PDF) of Colombian DIAN electronic documents, typeset in Rust and compiled to WebAssembly for Node.js, Deno, Bun, browsers and Cloudflare Workers",
+  "keywords": [
+    "dian",
+    "pdf",
+    "invoice",
+    "colombia",
+    "typst",
+    "webassembly"
+  ],
+  "license": "MIT AND Bitstream-Vera",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ronald-Cifuentes/tax-colombia-packages.git",
+    "directory": "npm/dian-pdf"
+  },
+  "type": "module",
+  "main": "./dist/nodejs.cjs",
+  "types": "./dist/dian_pdf.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/dian_pdf.d.ts",
+      "workerd": "./dist/module.js",
+      "deno": "./dist/module.js",
+      "node": "./dist/nodejs.cjs",
+      "default": "./browser.js"
+    }
+  },
+  "files": [
+    "browser.js",
+    "dist"
+  ]
+}

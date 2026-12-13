@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<?pi-before   data  with  spaces  ?>
+
+<doc   first = "1"
+   second='2'   >
+   <empty/>
+   <empty-pair></empty-pair>
+   <?pi-inside?>
+   <?pi-inside-data value?>
+	<tabbed>	</tabbed>
+</doc   >
+
+<?pi-after more data?>
+

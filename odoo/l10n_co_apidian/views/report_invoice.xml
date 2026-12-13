@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_invoice_document" inherit_id="account.report_invoice_document">
+        <xpath expr="//div[@name='comment']" position="before">
+            <div id="l10n_co_apidian_validation" class="d-flex mb-3 avoid-page-break-inside"
+                 t-if="o.l10n_co_apidian_state == 'accepted'">
+                <span class="me-3" t-field="o.l10n_co_apidian_qr"
+                      t-options="{'widget': 'barcode', 'symbology': 'QR', 'width': 128, 'height': 128}"/>
+                <p class="small text-break">CUFE/CUDE/CUDS: <span t-field="o.l10n_co_apidian_cufe"/></p>
+            </div>
+        </xpath>
+    </template>
+</odoo>

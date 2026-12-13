@@ -1,0 +1,7 @@
+<doc a="x y" b="1">first
+second
+third&#xD;
+fourth
+<inner>
+</inner>
+</doc>

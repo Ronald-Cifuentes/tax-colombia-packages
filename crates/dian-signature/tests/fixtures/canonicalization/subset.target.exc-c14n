@@ -1,0 +1,1 @@
+<a:target xmlns:a="urn:a" xmlns:b="urn:b" Id="target" z="2" xml:base="relative/" b:x="1"><inner>text<b:deep Id="deep" b:y="3"></b:deep></inner><a:same></a:same></a:target>

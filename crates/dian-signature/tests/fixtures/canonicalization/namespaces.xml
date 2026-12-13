@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<r:root xmlns:r="urn:r" xmlns:z="urn:z" xmlns:a="urn:a" xmlns="urn:default">
+  <child xmlns:a="urn:a" xmlns:r="urn:r">
+    <a:item xmlns:a="urn:a-override" xmlns:b="urn:b" b:flag="on">
+      <b:leaf xmlns="urn:other"><deep/></b:leaf>
+      <plain xmlns=""><inner xmlns=""/><r:reset xmlns="urn:default"/></plain>
+    </a:item>
+  </child>
+  <r:sibling xmlns:unused="urn:unused" xmlns:z="urn:z-changed"/>
+</r:root>

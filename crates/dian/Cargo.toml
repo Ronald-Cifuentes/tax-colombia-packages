@@ -1,0 +1,20 @@
+[package]
+name = "dian"
+description = "Colombian DIAN electronic invoicing engine: UBL 2.1 documents, CUFE/CUDE/CUNE, XAdES-EPES signature and DIAN web service messages"
+keywords = ["dian", "ubl", "xades", "colombia", "invoice"]
+categories = ["encoding", "cryptography"]
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[dependencies]
+roxmltree.workspace = true
+sha2.workspace = true
+rust_decimal = { version = "1.43", default-features = false, features = ["std"] }
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

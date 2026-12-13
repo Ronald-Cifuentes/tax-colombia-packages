@@ -1,0 +1,21 @@
+[package]
+name = "dian-payroll"
+description = "Colombian DIAN electronic payroll support document: NominaIndividual and NominaIndividualDeAjuste XML, CUNE and payroll catalogs"
+keywords = ["dian", "nomina", "payroll", "cune", "colombia"]
+categories = ["encoding"]
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[dependencies]
+dian.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+roxmltree.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

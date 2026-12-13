@@ -1,0 +1,42 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+license = "MIT"
+repository = "https://github.com/Ronald-Cifuentes/tax-colombia-packages"
+
+[workspace.dependencies]
+base64 = "0.23.1"
+dian = { path = "crates/dian", version = "0.1.0" }
+dian-payroll = { path = "crates/dian-payroll", version = "0.1.0" }
+dian-pdf = { path = "crates/dian-pdf", version = "0.1.0" }
+dian-signature = { path = "crates/dian-signature", version = "0.1.0" }
+dian-test-credentials = { path = "crates/dian-test-credentials", version = "0.1.0" }
+dian-transmission = { path = "crates/dian-transmission", version = "0.1.0" }
+getrandom = "0.4.4"
+roxmltree = "0.21.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.11.3"
+zip = { version = "9.9.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true

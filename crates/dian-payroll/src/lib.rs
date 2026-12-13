@@ -1,0 +1,13 @@
+pub mod adjustment;
+pub mod catalog;
+pub mod deductions;
+pub mod document;
+pub mod earnings;
+pub mod employer;
+mod fields;
+pub mod payment;
+pub mod payroll;
+pub mod period;
+pub mod totals;
+mod unique_code;
+pub mod worker;

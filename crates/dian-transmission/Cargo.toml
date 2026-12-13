@@ -1,0 +1,22 @@
+[package]
+name = "dian-transmission"
+description = "Secured SOAP 1.2 messages, response parsing and ZIP packaging for every operation of the Colombian DIAN web service"
+keywords = ["dian", "soap", "ws-security", "colombia", "invoice"]
+categories = ["encoding", "web-programming"]
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true
+dian-signature.workspace = true
+roxmltree.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+dian-test-credentials.workspace = true
+
+[lints]
+workspace = true

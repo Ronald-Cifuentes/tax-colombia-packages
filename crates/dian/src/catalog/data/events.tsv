@@ -1,0 +1,25 @@
+id	name	code
+1	Acuse de recibo de Factura Electrónica de Venta	030
+2	Reclamo de la Factura Electrónica de Venta	031
+3	Recibo del bien y/o prestación del servicio	032
+4	Aceptación expresa	033
+5	Aceptación Tácita	034
+6	Documento validado por la DIAN	02
+7	Documento rechazado por la DIAN	04
+8	Aval	035
+9	Inscripción de la factura electrónica de venta como título valor - RADIAN	036
+10	Endoso en propiedad	037
+11	Endoso en garantía	038
+12	Endoso en procuración	039
+13	Cancelación de endoso	040
+14	Limitaciones a la circulación de la factura electrónica de venta como título	041
+15	Terminación de las limitaciones a la circulación de la factura electrónica de venta como título	042
+16	Mandato	043
+17	Terminacion del Mandato	044
+18	Pago de la factura electrónica de venta como título valor	045
+19	Informe para el pago	046
+20	Endoso con efectos de cesión ordinaria	047
+21	Protesto	048
+22	Transferencia de los derechos económicos	049
+23	Notificación al deudor sobre la transferencia de los derechos económicos	050
+24	Pago de la transferencia de derechos económicos	051

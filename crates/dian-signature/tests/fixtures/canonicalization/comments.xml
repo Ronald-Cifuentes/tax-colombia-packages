@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!-- before the document element -->
+<?pi-before?>
+<doc><!-- inside -->text<!-- split -->continues<child><!--nested--></child></doc>
+<!-- after the document element -->
+<?pi-after?>

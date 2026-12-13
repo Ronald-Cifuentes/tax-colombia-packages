@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_pos_pos_form" model="ir.ui.view">
+        <field name="name">pos.order.form.l10n_co_apidian_pos</field>
+        <field name="model">pos.order</field>
+        <field name="inherit_id" ref="point_of_sale.view_pos_pos_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_l10n_co_apidian_send" type="object" string="Send to DIAN"
+                        invisible="not l10n_co_apidian_sendable"/>
+                <button name="action_l10n_co_apidian_status" type="object" string="DIAN Status"
+                        invisible="not l10n_co_apidian_cufe"/>
+                <button name="action_l10n_co_apidian_pdf" type="object" string="DIAN PDF"
+                        invisible="l10n_co_apidian_state != 'accepted' or not l10n_co_apidian_pdf_name"/>
+                <button name="action_l10n_co_apidian_email" type="object" string="Email through DIAN API"
+                        invisible="l10n_co_apidian_state != 'accepted'"/>
+            </xpath>
+            <xpath expr="//page[@name='extra']" position="after">
+                <page string="DIAN" name="l10n_co_apidian" invisible="not l10n_co_apidian_state and not l10n_co_apidian_sendable">
+                    <group>
+                        <field name="l10n_co_apidian_sendable" invisible="1"/>
+                        <field name="l10n_co_apidian_state"/>
+                        <field name="l10n_co_apidian_prefix"/>
+                        <field name="l10n_co_apidian_number"/>
+                        <field name="l10n_co_apidian_cufe" readonly="1"/>
+                        <field name="l10n_co_apidian_attachment_id"/>
+                        <field name="l10n_co_apidian_pdf_name" invisible="1"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

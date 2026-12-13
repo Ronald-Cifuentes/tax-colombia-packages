@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="pos_order_receipt" inherit_id="point_of_sale.pos_order_receipt">
+        <div name="before-footer" position="before">
+            <t t-set="dian" t-value="extra_data.get('l10n_co_apidian')"/>
+            <div class="text-center mt-2 mb-2" t-if="dian">
+                <div t-out="dian['number']"/>
+                <img t-att-src="dian['qr']" class="pos-receipt-qrcode"/>
+                <div class="text-break">CUDE: <t t-out="dian['cude']"/></div>
+            </div>
+        </div>
+    </template>
+</odoo>

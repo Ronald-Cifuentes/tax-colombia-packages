@@ -1,0 +1,27 @@
+[package]
+name = "dian-pdf"
+description = "Graphic representation (PDF) of Colombian DIAN electronic documents with apidian's designs, typeset with Typst"
+keywords = ["dian", "pdf", "invoice", "colombia", "typst"]
+categories = ["text-processing", "rendering"]
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "MIT AND Bitstream-Vera"
+
+[dependencies]
+dian.workspace = true
+dian-payroll.workspace = true
+qrcode = { version = "0.15", default-features = false, features = ["std", "svg"] }
+serde.workspace = true
+serde_json.workspace = true
+typst = "0.15.1"
+typst-layout = "0.15.1"
+typst-pdf = "0.15.1"
+
+[dev-dependencies]
+hayro = { version = "0.10", default-features = false }
+png = "0.18"
+
+[lints]
+workspace = true

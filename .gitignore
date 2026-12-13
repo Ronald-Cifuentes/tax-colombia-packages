@@ -1,0 +1,14 @@
+/artifacts/
+/target/
+node_modules/
+npm/*/dist/
+.scannerwork/
+.env
+.env.*
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.ai/
+.infisical.json
+.infisical.yaml

@@ -1,0 +1,185 @@
+{
+  "kind": "credit-note",
+  "template": {
+    "number": 2,
+    "receipt": false,
+    "own_stylesheet": true
+  },
+  "prefix": "NC",
+  "number": "702",
+  "date": "2026-12-11",
+  "time": "15:00:00",
+  "issuer": {
+    "company": {
+      "name": "ORACLE TEST SAS",
+      "identification_number": "900123456",
+      "dv": "8",
+      "regime": "Responsable de IVA",
+      "liabilities": "Agente de retención en el impuesto sobre las ventas",
+      "address": "CALLE 1 # 2-3",
+      "municipality": "Armenia",
+      "department": "Quindío",
+      "country": "Colombia",
+      "colombian": true,
+      "phone": "3001234567",
+      "email": "oracle@example.com"
+    },
+    "establishment": {
+      "name": null,
+      "address": null,
+      "municipality": null,
+      "department": null,
+      "phone": null,
+      "email": null
+    },
+    "economic_activity": null,
+    "vat_responsibility": null,
+    "identification_type": null,
+    "ica_rate": null,
+    "special_economic_zone": null
+  },
+  "counterparty": {
+    "name": "CLIENTE DEMO S.A.S.",
+    "identification_number": "900765432",
+    "dv": null,
+    "regime": "Responsable de IVA",
+    "liabilities": "Agente de retención en el impuesto sobre las ventas",
+    "address": "CRA 45 # 10-20",
+    "municipality": "Armenia",
+    "department": "Quindío",
+    "country": "Colombia",
+    "colombian": true,
+    "phone": "3104567890",
+    "email": "cliente@example.com"
+  },
+  "payment_forms": [
+    {
+      "form": "Contado",
+      "method": "Efectivo",
+      "duration_measure": null,
+      "due_date": null
+    }
+  ],
+  "lines": [
+    {
+      "code": "P-001",
+      "description": "DEVOLUCION PRODUCTO",
+      "notes": "Nota de linea",
+      "quantity": "1",
+      "unit_measure": "Unidad",
+      "line_extension_amount": "100000",
+      "price_amount": "100000",
+      "taxes": [
+        {
+          "tax_id": 1,
+          "name": "IVA",
+          "percent": "19",
+          "taxable_amount": "100000",
+          "tax_amount": "19000"
+        }
+      ],
+      "allowance_charges": [
+        {
+          "charge_indicator": false,
+          "reason": "DESCUENTO LINEA",
+          "amount": "0",
+          "base_amount": "100000"
+        }
+      ],
+      "lot_code": null,
+      "due_date": null,
+      "purchase_order_number": null
+    },
+    {
+      "code": "P-002",
+      "description": "MUESTRA GRATIS",
+      "notes": null,
+      "quantity": "1",
+      "unit_measure": "Unidad",
+      "line_extension_amount": "0",
+      "price_amount": "100000",
+      "taxes": [
+        {
+          "tax_id": 1,
+          "name": "IVA",
+          "percent": "0",
+          "taxable_amount": "0",
+          "tax_amount": "0"
+        }
+      ],
+      "allowance_charges": [],
+      "lot_code": null,
+      "due_date": null,
+      "purchase_order_number": null
+    }
+  ],
+  "taxes": [
+    {
+      "tax_id": 1,
+      "name": "IVA",
+      "taxable_amount": "100000",
+      "percent": "19",
+      "per_unit_amount": null,
+      "base_unit_measure": null,
+      "tax_amount": "19000"
+    }
+  ],
+  "withholdings": [
+    {
+      "tax_id": 6,
+      "name": "ReteRenta",
+      "taxable_amount": "100000",
+      "percent": "2.5",
+      "per_unit_amount": null,
+      "base_unit_measure": null,
+      "tax_amount": "2500"
+    }
+  ],
+  "allowance_charges": [
+    {
+      "charge_indicator": false,
+      "reason": "DESCUENTO",
+      "amount": "1000",
+      "base_amount": "100000"
+    }
+  ],
+  "totals": {
+    "line_extension_amount": "100000",
+    "allowance_total_amount": "1000",
+    "charge_total_amount": null,
+    "payable_amount": "118000"
+  },
+  "previous_balance": null,
+  "billing_reference": {
+    "number": "SETP990000001",
+    "unique_code": "af8eaffc8985ba3c76ed45c8ca6999b19486b00f191ec9c5fc61293aabb9a9ffd0b213e5c96e3e45542123714ebff359",
+    "issue_date": "2026-12-11"
+  },
+  "order_reference": {
+    "id": "OC-77",
+    "issue_date": "2026-12-01"
+  },
+  "unique_code": "f4a8ee3be1f6f6240bc2391fd7caff2689c915896c7d84e873cb36f27e424ed3dfdc405e5e563e709a430508186f3591",
+  "qr_text": "https://catalogo-vpfe-hab.dian.gov.co/document/searchqr?documentkey=f4a8ee3be1f6f6240bc2391fd7caff2689c915896c7d84e873cb36f27e424ed3dfdc405e5e563e709a430508186f3591",
+  "resolution": {
+    "number": "",
+    "date": "2019-01-19",
+    "prefix": "NC",
+    "from": "1",
+    "to": "1000",
+    "valid_from": "2019-01-19",
+    "valid_to": "2030-01-19"
+  },
+  "notes": "Devolución parcial",
+  "head_note": null,
+  "foot_note": null,
+  "seller_name": null,
+  "currency": "Peso colombiano",
+  "account_number": null,
+  "bank_accounts": [],
+  "payment_confirmation": false,
+  "export": null,
+  "event": null,
+  "point_of_sale": null,
+  "payroll": null
+}

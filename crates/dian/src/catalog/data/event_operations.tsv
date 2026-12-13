@@ -1,0 +1,37 @@
+id	event_id	name	code
+1	8	Aval	035
+2	9	Primera inscripción de la factura electrónica de venta como título valor para Negociación General	361
+3	9	Primera inscripción de la factura electrónica de venta como título valor para NegociaciónDirecta Previa	362
+4	9	Inscripción posterior de la factura electrónica de venta como título valor para Negociación General	363
+5	9	Inscripción posterior de la factura electrónica de venta como título valor para Negociación Directa Previa	364
+6	10	Endoso con responsabilidad del endosante	371
+7	10	Endoso sin responsabilidad del endosante	372
+8	11	Endoso en Garantía	038
+9	12	Endoso en Procuración	039
+10	13	Cancelación del Endoso en Garantia	401
+11	13	Cancelación del Endoso en Procuracion	402
+12	13	Tacha de Endosos por Endoso en Retorno	403
+13	14	Auto que decreta medida cautelar por embargo	411
+14	14	Auto que decreta medida cautelar por mandamiento de pago	412
+15	15	Terminación de limitación por sentencia	421
+16	15	Terminación de limitación por terminación anticipada	422
+17	16	Mandato Por documento General por Tiempo limitado	431
+18	16	Mandato Por documento General por Tiempo Ilimitado	432
+19	16	Mandato Por documento limitado por tiempo limitado	433
+20	16	Mandato Por documento limitado por tiempo Ilimitado	434
+21	17	Terminacion del Mandato por Revocacion del Mandante	441
+22	17	Terminacion del Mandato por Renuncia del mandatario	442
+23	17	Terminacion del Mandato por Rechazo del mandante	443
+24	18	Pago parcial de la factura electrónica de venta como título valor	451
+25	18	Pago total de la factura electrónica de venta como título valor	452
+26	19	Informe para el pago	046
+27	20	Endoso con efectos de cesión ordinaria	047
+28	21	Protesto por falta de aceptación	481
+29	21	Protesto por falta de pago	482
+30	22	Transferencia parcial de los derechos económicos con responsabilidad	491
+31	22	Transferencia total de los derechos económicos con responsabilidad	492
+32	22	Transferencia parcial de los derechos económicos sin responsabilidad	493
+33	22	Transferencia total de los derechos económicos sin responsabilidad	494
+34	23	Notificación al deudor sobre la transferencia de los derechos económicos	050
+35	24	Pago parcial de la transferencia de los derechos económicos	511
+36	24	Pago total de la transferencia de los derechos económicos	512

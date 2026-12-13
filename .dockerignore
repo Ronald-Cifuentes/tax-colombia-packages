@@ -1,0 +1,15 @@
+**
+!.cargo/audit.toml
+!Cargo.lock
+!Cargo.toml
+!LICENSE
+!crates/**
+!npm/**
+!odoo/**
+!rust-toolchain.toml
+!scripts/**
+npm/node_modules
+npm/*/dist
+**/.DS_Store
+**/__pycache__
+**/*.pyc

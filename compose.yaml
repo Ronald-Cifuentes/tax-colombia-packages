@@ -1,0 +1,196 @@
+name: tax-colombia-packages
+
+x-hardening: &hardening
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+
+x-postgres: &postgres
+  <<: *hardening
+  image: postgres:18.7-alpine3.25@sha256:160c9d77c84f677c94b26bd4756374f9e5a482a2d225b727776e4d8ad864bf58
+  user: postgres
+  environment:
+    POSTGRES_USER: odoo
+    POSTGRES_DB: postgres
+    POSTGRES_HOST_AUTH_METHOD: trust
+  healthcheck:
+    test: ["CMD", "pg_isready", "--username=odoo", "--dbname=postgres"]
+    interval: 5s
+    timeout: 5s
+    retries: 12
+  deploy:
+    resources:
+      limits:
+        cpus: "1"
+        memory: 768M
+
+x-odoo: &odoo
+  <<: *hardening
+  build:
+    context: .
+    target: odoo
+  image: tax-colombia-packages/odoo:local
+  pull_policy: build
+  tmpfs:
+    - /tmp
+    - /mnt/extra-addons:ro
+  volumes:
+    - odoo-data:/var/lib/odoo
+  depends_on:
+    db:
+      condition: service_healthy
+  deploy:
+    resources:
+      limits:
+        cpus: "2"
+        memory: 1536M
+
+x-toolchain: &toolchain
+  <<: *hardening
+  build:
+    context: .
+    target: toolchain
+  image: tax-colombia-packages/toolchain:local
+  pull_policy: build
+  profiles: [test]
+  tmpfs:
+    - /tmp
+  volumes:
+    - artifacts:/workspace/artifacts
+    - cargo-home:/cache/cargo
+    - cargo-target:/cache/target
+  deploy:
+    resources:
+      limits:
+        cpus: "4"
+        memory: 4G
+
+services:
+  db:
+    <<: *postgres
+    tmpfs:
+      - /var/run/postgresql
+    volumes:
+      - db-data:/var/lib/postgresql
+    networks: [db]
+    restart: unless-stopped
+
+  odoo-init:
+    <<: *odoo
+    read_only: false
+    entrypoint: ["scripts/odoo-init.sh"]
+    secrets: [odoo_admin_password]
+    environment:
+      ODOO_ADMIN_PASSWORD_FILE: /run/secrets/odoo_admin_password
+    networks: [db]
+
+  odoo:
+    <<: *odoo
+    entrypoint: ["odoo"]
+    depends_on:
+      db:
+        condition: service_healthy
+      odoo-init:
+        condition: service_completed_successfully
+    networks: [db, edge]
+    ports:
+      - "127.0.0.1:8069:8069"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "--show-error", "--output", "/dev/null", "http://127.0.0.1:8069/web/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+    restart: unless-stopped
+
+  test-db:
+    <<: *postgres
+    profiles: [test]
+    tmpfs:
+      - /var/run/postgresql
+      - /var/lib/postgresql
+    networks: [test-db]
+
+  odoo-test:
+    <<: *hardening
+    build:
+      context: .
+      target: odoo-test
+    image: tax-colombia-packages/odoo-test:local
+    pull_policy: build
+    profiles: [test]
+    entrypoint: ["scripts/odoo-test.sh"]
+    tmpfs:
+      - /tmp
+      - /var/lib/odoo:uid=100,gid=101
+      - /mnt/extra-addons:ro
+    volumes:
+      - artifacts:/workspace/artifacts
+    depends_on:
+      test-db:
+        condition: service_healthy
+    networks: [test-db]
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 2G
+
+  rust:
+    <<: *toolchain
+    command: ["scripts/rust.sh"]
+    depends_on:
+      odoo-test:
+        condition: service_completed_successfully
+
+  npm:
+    <<: *toolchain
+    command: ["scripts/npm.sh"]
+    tmpfs:
+      - /tmp
+      - /workspace/npm/dian-engine/dist
+      - /workspace/npm/dian-pdf/dist
+    shm_size: 512m
+    depends_on:
+      rust:
+        condition: service_completed_successfully
+
+  test:
+    <<: *hardening
+    image: tax-colombia-packages/toolchain:local
+    pull_policy: never
+    profiles: [test]
+    network_mode: none
+    command: ["ls", "-l", "artifacts"]
+    volumes:
+      - artifacts:/workspace/artifacts:ro
+    depends_on:
+      odoo-test:
+        condition: service_completed_successfully
+      rust:
+        condition: service_completed_successfully
+      npm:
+        condition: service_completed_successfully
+    deploy:
+      resources:
+        limits:
+          cpus: "0.25"
+          memory: 64M
+
+networks:
+  db:
+    internal: true
+  test-db:
+    internal: true
+  edge: {}
+
+volumes:
+  artifacts:
+  cargo-home:
+  cargo-target:
+  db-data:
+  odoo-data:
+
+secrets:
+  odoo_admin_password:
+    environment: ODOO_ADMIN_PASSWORD

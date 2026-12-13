@@ -1,0 +1,20 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "sh scripts/build.sh",
+    "lint": "eslint .",
+    "test": "cd .. && mkdir -p artifacts && node --test --experimental-test-coverage --test-coverage-include=npm/*/browser.js --test-coverage-lines=100 --test-coverage-branches=100 --test-coverage-functions=100 --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=artifacts/npm.lcov npm/test/*.test.js",
+    "smoke": "CLOUDFLARE_CF_FETCH_ENABLED=false WRANGLER_SEND_METRICS=false node --test smoke/*.test.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "deno": "^2.9.9",
+    "eslint": "^10.16.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "globals": "^17.15.0",
+    "playwright-core": "^1.66.0",
+    "typescript": "~6.0.3",
+    "wrangler": "^4.173.1"
+  }
+}

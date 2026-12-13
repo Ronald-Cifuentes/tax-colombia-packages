@@ -1,0 +1,42 @@
+[package]
+name = "dian-wasm"
+description = "WebAssembly bindings of the DIAN engine published as the dian-engine and dian-pdf npm packages"
+publish = false
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = ["engine", "pdf"]
+engine = [
+    "dep:dian",
+    "dep:dian-payroll",
+    "dep:dian-signature",
+    "dep:dian-transmission",
+    "dep:getrandom",
+]
+pdf = ["dep:dian", "dep:dian-payroll", "dep:dian-pdf"]
+
+[dependencies]
+dian = { workspace = true, optional = true }
+dian-payroll = { workspace = true, optional = true }
+dian-pdf = { workspace = true, optional = true }
+dian-signature = { workspace = true, optional = true }
+dian-transmission = { workspace = true, optional = true }
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+dian-test-credentials.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+getrandom = { workspace = true, features = ["wasm_js"], optional = true }
+wasm-bindgen = "=0.2.130"
+
+[lints]
+workspace = true

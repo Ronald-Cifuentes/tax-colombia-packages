@@ -1,0 +1,26 @@
+{
+    'name': 'Colombia - DIAN Electronic Invoicing through apidian',
+    'version': '1.0',
+    'category': 'Accounting/Localizations/EDI',
+    'countries': ['co'],
+    'summary': "Electronic invoices, notes, support documents and RADIAN events through an apidian-compatible API",
+    'depends': [
+        'base_address_extended',
+        'l10n_co',
+    ],
+    'data': [
+        'security/ir.access.csv',
+        'data/l10n_co_apidian.responsibility.csv',
+        'data/res_country_data.xml',
+        'data/res.city.csv',
+        'views/account_journal_views.xml',
+        'views/account_move_views.xml',
+        'views/account_tax_views.xml',
+        'views/report_invoice.xml',
+        'views/res_partner_views.xml',
+        'views/res_city_views.xml',
+        'views/res_config_settings_views.xml',
+    ],
+    'author': 'Tax Colombia',
+    'license': 'Other OSI approved licence',
+}

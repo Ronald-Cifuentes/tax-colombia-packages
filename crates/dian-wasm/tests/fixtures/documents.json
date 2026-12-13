@@ -1,0 +1,671 @@
+{
+  "issuer": {
+    "company": {
+      "name": "ORACLE TEST SAS",
+      "email": "oracle@example.com",
+      "identification_number": "900123456",
+      "dv": "8",
+      "type_document_identification_id": 6,
+      "type_organization_id": 1,
+      "type_regime_id": 1,
+      "type_liability_id": 14,
+      "municipality_id": 820,
+      "country_id": 46,
+      "language_id": 79,
+      "tax_id": 1,
+      "merchant_registration": "0000000-00",
+      "address": "CALLE 1 # 2-3",
+      "phone": "3001234567"
+    },
+    "software_id": "a3b1c2d4-0000-4000-8000-000000000001",
+    "type_environment_id": 2,
+    "type_currency_id": 35,
+    "catalog_url": "https://catalogo-vpfe-hab.dian.gov.co"
+  },
+  "today": {
+    "date": "2026-12-11",
+    "time": "10:15:30"
+  },
+  "invoice": {
+    "resolution": {
+      "type_document_id": 1,
+      "prefix": "SETP",
+      "resolution": "18760000001",
+      "technical_key": "fc8eac422eba16e22ffd8c6f94b3f40a6e38162c",
+      "from": 990000000,
+      "to": 995000000,
+      "date_from": "2019-01-19",
+      "date_to": "2030-01-19"
+    },
+    "request": {
+      "number": 990000001,
+      "type_document_id": 1,
+      "date": "2026-12-11",
+      "time": "10:15:30",
+      "resolution_number": "18760000001",
+      "prefix": "SETP",
+      "notes": "Factura de prueba | con nota\nmultilinea",
+      "sendmail": false,
+      "order_reference": {
+        "id_order": "OC-77",
+        "issue_date_order": "2026-12-01"
+      },
+      "customer": {
+        "identification_number": "900765432",
+        "dv": "6",
+        "name": "CLIENTE DEMO S.A.S.",
+        "phone": "3104567890",
+        "address": "CRA 45 # 10-20",
+        "email": "cliente@example.com",
+        "merchant_registration": "0000001",
+        "type_document_identification_id": 6,
+        "type_organization_id": 1,
+        "type_liability_id": 14,
+        "municipality_id": 820,
+        "type_regime_id": 1
+      },
+      "payment_form": {
+        "payment_form_id": 2,
+        "payment_method_id": 30,
+        "payment_due_date": "2027-01-10",
+        "duration_measure": "30"
+      },
+      "allowance_charges": [
+        {
+          "discount_id": 1,
+          "charge_indicator": false,
+          "allowance_charge_reason": "DESCUENTO GENERAL",
+          "amount": "5000.00",
+          "base_amount": "105000.00"
+        }
+      ],
+      "legal_monetary_totals": {
+        "line_extension_amount": "105000.00",
+        "tax_exclusive_amount": "105000.00",
+        "tax_inclusive_amount": "124950.00",
+        "allowance_total_amount": "5000.00",
+        "charge_total_amount": "0.00",
+        "payable_amount": "119950.00"
+      },
+      "tax_totals": [
+        {
+          "tax_id": 1,
+          "tax_amount": "19950.00",
+          "percent": "19.00",
+          "taxable_amount": "105000.00"
+        }
+      ],
+      "with_holding_tax_total": [
+        {
+          "tax_id": 6,
+          "tax_amount": "2625.00",
+          "percent": "2.50",
+          "taxable_amount": "105000.00"
+        }
+      ],
+      "invoice_lines": [
+        {
+          "unit_measure_id": 70,
+          "invoiced_quantity": "2",
+          "line_extension_amount": "100000.00",
+          "free_of_charge_indicator": false,
+          "allowance_charges": [
+            {
+              "charge_indicator": false,
+              "allowance_charge_reason": "DESCUENTO LINEA",
+              "amount": "0.00",
+              "base_amount": "100000.00"
+            }
+          ],
+          "tax_totals": [
+            {
+              "tax_id": 1,
+              "tax_amount": "19000.00",
+              "taxable_amount": "100000.00",
+              "percent": "19.00"
+            }
+          ],
+          "description": "PRODUCTO DE PRUEBA & <ESPECIAL>",
+          "notes": "Nota de linea",
+          "code": "P-001",
+          "type_item_identification_id": 4,
+          "price_amount": "50000.00",
+          "base_quantity": "1"
+        },
+        {
+          "unit_measure_id": 70,
+          "invoiced_quantity": "1",
+          "line_extension_amount": "5000.00",
+          "free_of_charge_indicator": false,
+          "tax_totals": [
+            {
+              "tax_id": 1,
+              "tax_amount": "950.00",
+              "taxable_amount": "5000.00",
+              "percent": "19.00"
+            }
+          ],
+          "description": "SERVICIO ADICIONAL",
+          "code": "S-002",
+          "type_item_identification_id": 4,
+          "price_amount": "5000.00",
+          "base_quantity": "1"
+        }
+      ]
+    }
+  },
+  "credit_note": {
+    "resolution": {
+      "type_document_id": 4,
+      "prefix": "NC",
+      "resolution": null,
+      "technical_key": null,
+      "from": 1,
+      "to": 99999999,
+      "date_from": null,
+      "date_to": null
+    },
+    "request": {
+      "number": 1,
+      "type_document_id": 4,
+      "date": "2026-12-11",
+      "time": "15:00:00",
+      "prefix": "NC",
+      "sendmail": false,
+      "notes": "Devolución parcial",
+      "discrepancyresponsecode": 2,
+      "discrepancyresponsedescription": "Anulación",
+      "billing_reference": {
+        "number": "SETP990000001",
+        "uuid": "af8eaffc8985ba3c76ed45c8ca6999b19486b00f191ec9c5fc61293aabb9a9ffd0b213e5c96e3e45542123714ebff359",
+        "issue_date": "2026-12-11"
+      },
+      "invoice_period": {
+        "start_date": "2026-12-01",
+        "end_date": "2026-12-31"
+      },
+      "order_reference": {
+        "id_order": "OC-77",
+        "issue_date_order": "2026-12-01"
+      },
+      "idcurrency": 35,
+      "calculationrate": "1",
+      "calculationratedate": "2026-12-11",
+      "customer": {
+        "identification_number": "900765432",
+        "name": "CLIENTE DEMO S.A.S.",
+        "phone": "3104567890",
+        "address": "CRA 45 # 10-20",
+        "email": "cliente@example.com",
+        "merchant_registration": "0000001",
+        "type_document_identification_id": 6,
+        "type_organization_id": 1,
+        "type_liability_id": 14,
+        "municipality_id": 820,
+        "type_regime_id": 1
+      },
+      "allowance_charges": [
+        {
+          "discount_id": 1,
+          "charge_indicator": false,
+          "allowance_charge_reason": "DESCUENTO",
+          "amount": "1000.00",
+          "base_amount": "100000.00"
+        }
+      ],
+      "legal_monetary_totals": {
+        "line_extension_amount": "100000.00",
+        "tax_exclusive_amount": "100000.00",
+        "tax_inclusive_amount": "119000.00",
+        "allowance_total_amount": "1000.00",
+        "payable_amount": "118000.00"
+      },
+      "tax_totals": [
+        {
+          "tax_id": 1,
+          "tax_amount": "19000.00",
+          "percent": "19.00",
+          "taxable_amount": "100000.00"
+        }
+      ],
+      "with_holding_tax_total": [
+        {
+          "tax_id": 6,
+          "tax_amount": "2500.00",
+          "percent": "2.50",
+          "taxable_amount": "100000.00"
+        }
+      ],
+      "credit_note_lines": [
+        {
+          "unit_measure_id": 70,
+          "invoiced_quantity": "1",
+          "line_extension_amount": "100000.00",
+          "free_of_charge_indicator": false,
+          "tax_totals": [
+            {
+              "tax_id": 1,
+              "tax_amount": "19000.00",
+              "taxable_amount": "100000.00",
+              "percent": "19.00"
+            }
+          ],
+          "description": "DEVOLUCION PRODUCTO",
+          "code": "P-001",
+          "type_item_identification_id": 4,
+          "price_amount": "100000.00",
+          "base_quantity": "1",
+          "notes": "Nota de linea",
+          "brandname": "MARCA",
+          "modelname": "MODELO",
+          "allowance_charges": [
+            {
+              "charge_indicator": false,
+              "allowance_charge_reason": "DESCUENTO LINEA",
+              "amount": "0.00",
+              "base_amount": "100000.00"
+            }
+          ]
+        },
+        {
+          "unit_measure_id": 70,
+          "invoiced_quantity": "1",
+          "line_extension_amount": "0.00",
+          "free_of_charge_indicator": true,
+          "tax_totals": [
+            {
+              "tax_id": 1,
+              "tax_amount": "0.00",
+              "taxable_amount": "0.00",
+              "percent": "0.00"
+            }
+          ],
+          "description": "MUESTRA GRATIS",
+          "code": "P-002",
+          "type_item_identification_id": 4,
+          "price_amount": "100000.00",
+          "base_quantity": "1",
+          "reference_price_id": 3,
+          "is_RNDC": true,
+          "RNDC_consignment_number": "777",
+          "internal_consignment_number": "I-7",
+          "value_consignment": "500",
+          "unit_measure_consignment_id": 70,
+          "quantity_consignment": "1"
+        }
+      ]
+    }
+  },
+  "debit_note": {
+    "resolution": {
+      "type_document_id": 5,
+      "prefix": "ND",
+      "resolution": null,
+      "technical_key": null,
+      "from": 1,
+      "to": 99999999,
+      "date_from": null,
+      "date_to": null
+    },
+    "request": {
+      "number": 1,
+      "type_document_id": 5,
+      "date": "2026-12-11",
+      "time": "15:30:00",
+      "prefix": "ND",
+      "sendmail": false,
+      "notes": "Intereses de mora",
+      "discrepancyresponsecode": 1,
+      "billing_reference": {
+        "number": "SETP990000001",
+        "uuid": "af8eaffc8985ba3c76ed45c8ca6999b19486b00f191ec9c5fc61293aabb9a9ffd0b213e5c96e3e45542123714ebff359",
+        "issue_date": "2026-12-11"
+      },
+      "customer": {
+        "identification_number": "900765432",
+        "dv": "6",
+        "name": "CLIENTE DEMO S.A.S.",
+        "phone": "3104567890",
+        "address": "CRA 45 # 10-20",
+        "email": "cliente@example.com",
+        "merchant_registration": "0000001",
+        "type_document_identification_id": 6,
+        "type_organization_id": 1,
+        "type_liability_id": 14,
+        "municipality_id": 820,
+        "type_regime_id": 1
+      },
+      "allowance_charges": [
+        {
+          "discount_id": 1,
+          "charge_indicator": true,
+          "allowance_charge_reason": "RECARGO",
+          "amount": "500.00",
+          "base_amount": "10000.00"
+        }
+      ],
+      "requested_monetary_totals": {
+        "line_extension_amount": "10000.00",
+        "tax_exclusive_amount": "10000.00",
+        "tax_inclusive_amount": "11900.00",
+        "charge_total_amount": "500.00",
+        "payable_amount": "12400.00"
+      },
+      "tax_totals": [
+        {
+          "tax_id": 1,
+          "tax_amount": "1900.00",
+          "percent": "19.00",
+          "taxable_amount": "10000.00"
+        }
+      ],
+      "debit_note_lines": [
+        {
+          "unit_measure_id": 70,
+          "invoiced_quantity": "1",
+          "line_extension_amount": "10000.00",
+          "free_of_charge_indicator": false,
+          "tax_totals": [
+            {
+              "tax_id": 1,
+              "tax_amount": "1900.00",
+              "taxable_amount": "10000.00",
+              "percent": "19.00"
+            }
+          ],
+          "description": "INTERESES",
+          "code": "INT-1",
+          "type_item_identification_id": 4,
+          "price_amount": "10000.00",
+          "base_quantity": "1"
+        },
+        {
+          "unit_measure_id": 70,
+          "invoiced_quantity": "1",
+          "line_extension_amount": "0.00",
+          "free_of_charge_indicator": true,
+          "tax_totals": [
+            {
+              "tax_id": 1,
+              "tax_amount": "0.00",
+              "taxable_amount": "0.00",
+              "percent": "0.00"
+            }
+          ],
+          "description": "OBSEQUIO",
+          "code": "OBS-1",
+          "type_item_identification_id": 4,
+          "price_amount": "2000.00",
+          "base_quantity": "1",
+          "reference_price_id": 1
+        }
+      ]
+    }
+  },
+  "stamp": {
+    "software_pin": "12345"
+  },
+  "signature": {
+    "extension_content_position": 1,
+    "signing_time": "2026-12-11T10:15:30-05:00",
+    "claimed_role": "supplier"
+  },
+  "application_response": "<ApplicationResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\"><cbc:IssueDate>2026-12-11</cbc:IssueDate><cbc:IssueTime>10:16:00-05:00</cbc:IssueTime></ApplicationResponse>",
+  "event": {
+    "event_id": 1
+  },
+  "transmission": {
+    "file_name": "z09001234560002600000001.zip",
+    "security": {
+      "environment": "habilitation",
+      "created": "2026-12-11T15:15:30.000Z",
+      "expires": "2026-12-11T15:16:30.000Z"
+    }
+  },
+  "point_of_sale": {
+    "resolution": {
+      "type_document_id": 15,
+      "prefix": "POS",
+      "resolution": "18760000015",
+      "technical_key": null,
+      "from": 1,
+      "to": 5000,
+      "date_from": "2025-01-01",
+      "date_to": "2030-12-31"
+    },
+    "request": {
+      "number": 1001,
+      "type_document_id": 15,
+      "date": "2025-10-01",
+      "time": "12:00:00",
+      "due_date": "2025-10-01",
+      "postal_zone_code": "630001",
+      "software_manufacturer": {
+        "name": "Ana Gómez",
+        "business_name": "SOFTWARE SAS",
+        "software_name": "Caja Fácil"
+      },
+      "buyer_benefits": {
+        "code": "222222222222",
+        "name": "Consumidor Final",
+        "points": "0"
+      },
+      "cash_information": {
+        "plate_number": "CAJA-01",
+        "location": "Piso 1",
+        "cashier": "Luis",
+        "cash_type": "Mostrador",
+        "sales_code": "V-9",
+        "subtotal": "10000.00"
+      },
+      "customer": {
+        "identification_number": "222222222222",
+        "name": "Consumidor Final",
+        "email": "cliente@example.com"
+      },
+      "payment_form": {
+        "payment_form_id": 1,
+        "payment_method_id": 10
+      },
+      "tax_totals": [
+        {
+          "tax_id": 1,
+          "tax_amount": "1900.00",
+          "percent": "19.00",
+          "taxable_amount": "10000.00"
+        }
+      ],
+      "legal_monetary_totals": {
+        "line_extension_amount": "10000.00",
+        "tax_exclusive_amount": "10000.00",
+        "tax_inclusive_amount": "11900.00",
+        "payable_amount": "11900.00"
+      },
+      "invoice_lines": [
+        {
+          "unit_measure_id": 70,
+          "invoiced_quantity": "1",
+          "line_extension_amount": "10000.00",
+          "description": "Café",
+          "code": "CAFE",
+          "type_item_identification_id": 4,
+          "price_amount": "10000.00",
+          "base_quantity": "1",
+          "tax_totals": [
+            {
+              "tax_id": 1,
+              "tax_amount": "1900.00",
+              "taxable_amount": "10000.00",
+              "percent": "19.00"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "radian_event": {
+    "event_id": 8,
+    "event_operation_id": 1,
+    "number": "AVAL-1",
+    "notes": [
+      "ORACLE TEST SAS, identificado con NIT No. 900123456, manifiesto expresamente que actúo por aval de CLIENTE DEMO S.A.S., de forma total"
+    ],
+    "sender_legal_entities": [
+      {
+        "name": "ORACLE TEST SAS",
+        "identification_number": "900123456",
+        "dv": "8",
+        "type_document_identification_id": 6,
+        "type_organization_id": 1,
+        "amount": "0.00"
+      }
+    ],
+    "issuer_legal_entities": [
+      {
+        "name": "CLIENTE DEMO S.A.S.",
+        "identification_number": "900765432",
+        "dv": "1",
+        "type_document_identification_id": 6,
+        "type_organization_id": 1,
+        "amount": "1190000.00"
+      }
+    ],
+    "extension_values": {
+      "ValorFEVavala": "1190000.00",
+      "ValorPagado": "1.00"
+    }
+  },
+  "payroll": {
+    "software_pin": "12345",
+    "time": "10:15:30",
+    "request": {
+      "type_document_id": 9,
+      "establishment_name": "TORRE SOFTWARE",
+      "establishment_address": "CLL 11 NRO 21-73 BRR LA CABAÑA",
+      "establishment_phone": "3226563672",
+      "establishment_municipality": 600,
+      "establishment_email": "alternate_email@alternate.com",
+      "head_note": "PRUEBA DE TEXTO LIBRE QUE DEBE POSICIONARSE EN EL ENCABEZADO DE PAGINA DE LA REPRESENTACION GRAFICA DE LA FACTURA ELECTRONICA VALIDACION PREVIA DIAN",
+      "foot_note": "PRUEBA DE TEXTO LIBRE QUE DEBE POSICIONARSE EN EL PIE DE PAGINA DE LA REPRESENTACION GRAFICA DE LA FACTURA ELECTRONICA VALIDACION PREVIA DIAN",
+      "novelty": {
+        "novelty": false,
+        "uuidnov": ""
+      },
+      "period": {
+        "admision_date": "2018-10-10",
+        "settlement_start_date": "2021-07-01",
+        "settlement_end_date": "2021-07-31",
+        "worked_time": "785.00",
+        "issue_date": "2021-07-28"
+      },
+      "sendmail": true,
+      "sendmailtome": true,
+      "worker_code": "41946692",
+      "prefix": "NI",
+      "consecutive": 100051,
+      "payroll_period_id": 4,
+      "notes": "PRUEBA DE ENVIO DE NOMINA ELECTRONICA",
+      "worker": {
+        "type_worker_id": 1,
+        "sub_type_worker_id": 1,
+        "payroll_type_document_identification_id": 3,
+        "municipality_id": 822,
+        "type_contract_id": 1,
+        "high_risk_pension": false,
+        "identification_number": 41946692,
+        "surname": "CARDONA",
+        "second_surname": "VILLADA",
+        "first_name": "ELIZABETH",
+        "middle_name": null,
+        "address": "BRR LIMONAR MZ 6 CS 3 ET 1",
+        "integral_salarary": false,
+        "salary": "1500000.00",
+        "email": "somemail@somehost.com"
+      },
+      "payment": {
+        "payment_method_id": 10,
+        "bank_name": "BANCO DAVIVIENDA",
+        "account_type": "AHORROS",
+        "account_number": "126070603280"
+      },
+      "payment_dates": [
+        {
+          "payment_date": "2021-03-10"
+        }
+      ],
+      "accrued": {
+        "worked_days": 30,
+        "salary": "750000.00",
+        "transportation_allowance": "115000.00",
+        "accrued_total": "865000.00"
+      },
+      "deductions": {
+        "eps_type_law_deductions_id": 1,
+        "eps_deduction": "60000.00",
+        "pension_type_law_deductions_id": 5,
+        "pension_deduction": "60000.00",
+        "deductions_total": "120000.00"
+      }
+    }
+  },
+  "payroll_adjustment": {
+    "request": {
+      "type_document_id": 10,
+      "establishment_name": "TORRE SOFTWARE",
+      "establishment_address": "CLL 11 NRO 21-73 BRR LA CABAÑA",
+      "establishment_phone": "3226563672",
+      "establishment_municipality": 600,
+      "establishment_email": "alternate_email@alternate.com",
+      "head_note": "PRUEBA DE TEXTO LIBRE QUE DEBE POSICIONARSE EN EL ENCABEZADO DE PAGINA DE LA REPRESENTACION GRAFICA DE LA FACTURA ELECTRONICA VALIDACION PREVIA DIAN",
+      "foot_note": "PRUEBA DE TEXTO LIBRE QUE DEBE POSICIONARSE EN EL PIE DE PAGINA DE LA REPRESENTACION GRAFICA DE LA FACTURA ELECTRONICA VALIDACION PREVIA DIAN",
+      "type_note": 2,
+      "predecessor": {
+        "predecessor_number": 100003,
+        "predecessor_cune": "f82fc0af4e13aa1b12e532471f437fa5e56595bfa99a36b7d102e70c827ff174cd20977fec3e0c5a904ff1c4c3a44364",
+        "predecessor_issue_date": "2021-07-28"
+      },
+      "period": {
+        "admision_date": "2018-10-10",
+        "settlement_start_date": "2021-07-01",
+        "settlement_end_date": "2021-07-15",
+        "worked_time": "15.00",
+        "issue_date": "2021-07-28"
+      },
+      "prefix": "NA",
+      "consecutive": 100003,
+      "payroll_period_id": 4,
+      "notes": "PRUEBA DE ENVIO DE NOMINA DE AJUSTE ELECTRONICA - ELIMINAR",
+      "worker_code": "41946692"
+    }
+  },
+  "rips": {
+    "obligated": "900123456",
+    "invoice": "SETP990000001",
+    "request": {
+      "usuarios": [
+        {
+          "tipoDocumentoIdentificacion": "CC",
+          "numDocumentoIdentificacion": "1020304050"
+        }
+      ]
+    }
+  },
+  "printing": {
+    "resolution": {
+      "number": "18760000001",
+      "date": "2019-01-19",
+      "prefix": "SETP",
+      "from": "990000000",
+      "to": "995000000",
+      "valid_from": "2019-01-19",
+      "valid_to": "2030-01-19"
+    },
+    "representation": {
+      "head_note": "Gracias por su compra",
+      "foot_note": "Documento de prueba"
+    },
+    "template": {
+      "number": 2
+    }
+  }
+}

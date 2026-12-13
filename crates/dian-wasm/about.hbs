@@ -1,0 +1,16 @@
+# Third-party licenses
+
+The WebAssembly module of this package is compiled from the following Rust crates.
+
+{{#each licenses}}
+## {{name}} ({{id}})
+
+{{#each used_by}}
+- {{crate.name}} {{crate.version}}
+{{/each}}
+
+```text
+{{{text}}}
+```
+
+{{/each}}

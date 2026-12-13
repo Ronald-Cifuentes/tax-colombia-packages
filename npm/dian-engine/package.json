@@ -1,0 +1,36 @@
+{
+  "name": "dian-engine",
+  "version": "0.1.0",
+  "description": "Colombian DIAN electronic invoicing engine compiled from Rust to WebAssembly for Node.js, Deno, Bun, browsers and Cloudflare Workers",
+  "keywords": [
+    "dian",
+    "ubl",
+    "cufe",
+    "xades",
+    "colombia",
+    "invoice",
+    "webassembly"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ronald-Cifuentes/tax-colombia-packages.git",
+    "directory": "npm/dian-engine"
+  },
+  "type": "module",
+  "main": "./dist/nodejs.cjs",
+  "types": "./dist/dian_engine.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/dian_engine.d.ts",
+      "workerd": "./dist/module.js",
+      "deno": "./dist/module.js",
+      "node": "./dist/nodejs.cjs",
+      "default": "./browser.js"
+    }
+  },
+  "files": [
+    "browser.js",
+    "dist"
+  ]
+}

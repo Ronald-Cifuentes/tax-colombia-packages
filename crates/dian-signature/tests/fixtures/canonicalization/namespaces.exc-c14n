@@ -1,0 +1,9 @@
+<r:root xmlns:r="urn:r">
+  <child xmlns="urn:default">
+    <a:item xmlns:a="urn:a-override" xmlns:b="urn:b" b:flag="on">
+      <b:leaf><deep xmlns="urn:other"></deep></b:leaf>
+      <plain xmlns=""><inner></inner><r:reset></r:reset></plain>
+    </a:item>
+  </child>
+  <r:sibling></r:sibling>
+</r:root>

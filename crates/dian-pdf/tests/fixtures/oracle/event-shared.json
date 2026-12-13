@@ -1,0 +1,42 @@
+{
+ "kind": "event",
+ "template": {
+  "number": 1,
+  "receipt": false,
+  "own_stylesheet": true
+ },
+ "date": "2026-12-11",
+ "time": "12:32:20",
+ "issuer": {
+  "company": {
+   "name": "ORACLE TEST SAS",
+   "identification_number": "900123456",
+   "dv": "8",
+   "regime": "Responsable de IVA",
+   "liabilities": "Agente de retención en el impuesto sobre las ventas",
+   "address": "CALLE 1 # 2-3",
+   "municipality": "Armenia",
+   "department": "Quindío",
+   "country": "Colombia",
+   "colombian": true,
+   "phone": "3001234567",
+   "email": "oracle@example.com"
+  },
+  "establishment": {}
+ },
+ "counterparty": {
+  "identification_number": "900765432",
+  "name": "CLIENTE DEMO S.A.S."
+ },
+ "billing_reference": {
+  "number": "FEPV1234",
+  "unique_code": "3c1d4d1e7f6a2b9c0d8e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f8a"
+ },
+ "event": {
+  "code": "030",
+  "name": "Acuse de recibo de Factura Electrónica de Venta"
+ },
+ "notes": null,
+ "unique_code": "a0c10e68e8182d13608370d1bbb798bd7dc8351c174c5fa9fb0bd1d59a9211996b44e7b3f5271c5531a593befe4c6b4e",
+ "qr_text": "https://catalogo-vpfe-hab.dian.gov.co/document/searchqr?documentkey=a0c10e68e8182d13608370d1bbb798bd7dc8351c174c5fa9fb0bd1d59a9211996b44e7b3f5271c5531a593befe4c6b4e"
+}

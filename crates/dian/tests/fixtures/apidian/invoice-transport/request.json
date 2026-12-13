@@ -1,0 +1,84 @@
+{
+  "number": 990000203,
+  "type_document_id": 1,
+  "date": "2026-12-11",
+  "time": "14:00:00",
+  "prefix": "SETP",
+  "resolution_number": "18760000001",
+  "sendmail": false,
+  "customer": {
+    "identification_number": "900765432",
+    "dv": "6",
+    "name": "CLIENTE DEMO S.A.S.",
+    "phone": "3104567890",
+    "address": "CRA 45 # 10-20",
+    "email": "cliente@example.com",
+    "merchant_registration": "0000001",
+    "type_document_identification_id": 6,
+    "type_organization_id": 1,
+    "type_liability_id": 14,
+    "municipality_id": 820,
+    "type_regime_id": 1
+  },
+  "legal_monetary_totals": {
+    "line_extension_amount": "150000.00",
+    "tax_exclusive_amount": "150000.00",
+    "tax_inclusive_amount": "178500.00",
+    "payable_amount": "178500.00"
+  },
+  "tax_totals": [
+    {
+      "tax_id": 1,
+      "tax_amount": "28500.00",
+      "percent": "19.00",
+      "taxable_amount": "150000.00"
+    }
+  ],
+  "invoice_lines": [
+    {
+      "unit_measure_id": 70,
+      "invoiced_quantity": "1",
+      "line_extension_amount": "100000.00",
+      "free_of_charge_indicator": false,
+      "tax_totals": [
+        {
+          "tax_id": 1,
+          "tax_amount": "19000.00",
+          "taxable_amount": "100000.00",
+          "percent": "19.00"
+        }
+      ],
+      "description": "FLETE BOGOTA MEDELLIN",
+      "code": "TR-1",
+      "type_item_identification_id": 4,
+      "price_amount": "100000.00",
+      "base_quantity": "1",
+      "is_RNDC": true,
+      "RNDC_consignment_number": "12345678",
+      "internal_consignment_number": "INT-9",
+      "value_consignment": "100000",
+      "unit_measure_consignment_id": 767,
+      "quantity_consignment": "2.5"
+    },
+    {
+      "unit_measure_id": 70,
+      "invoiced_quantity": "1",
+      "line_extension_amount": "50000.00",
+      "free_of_charge_indicator": false,
+      "tax_totals": [
+        {
+          "tax_id": 1,
+          "tax_amount": "9500.00",
+          "taxable_amount": "50000.00",
+          "percent": "19.00"
+        }
+      ],
+      "description": "CARGUE",
+      "code": "TR-2",
+      "type_item_identification_id": 4,
+      "price_amount": "50000.00",
+      "base_quantity": "1",
+      "is_RNDC": false
+    }
+  ]
+}

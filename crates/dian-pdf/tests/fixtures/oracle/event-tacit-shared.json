@@ -1,0 +1,42 @@
+{
+ "kind": "event",
+ "template": {
+  "number": 1,
+  "receipt": false,
+  "own_stylesheet": true
+ },
+ "date": "2026-12-11",
+ "time": "12:32:40",
+ "issuer": {
+  "company": {
+   "name": "ORACLE TEST SAS",
+   "identification_number": "900123456",
+   "dv": "8",
+   "regime": "Responsable de IVA",
+   "liabilities": "Agente de retención en el impuesto sobre las ventas",
+   "address": "CALLE 1 # 2-3",
+   "municipality": "Armenia",
+   "department": "Quindío",
+   "country": "Colombia",
+   "colombian": true,
+   "phone": "3001234567",
+   "email": "oracle@example.com"
+  },
+  "establishment": {}
+ },
+ "counterparty": {
+  "identification_number": "800197268",
+  "name": "Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales"
+ },
+ "billing_reference": {
+  "number": "SETP990000001",
+  "unique_code": "af8eaffc8985ba3c76ed45c8ca6999b19486b00f191ec9c5fc61293aabb9a9ffd0b213e5c96e3e45542123714ebff359"
+ },
+ "event": {
+  "code": "034",
+  "name": "Aceptación Tácita"
+ },
+ "notes": "Manifiesto bajo la gravedad de juramento que transcurridos 3 días hábiles contados desde la creación del Recibo de bienes y servicios, el adquirente CLIENTE DEMO S.A.S. identificado con NIT 900765432 no manifestó expresamente la aceptación o rechazo de la referida factura, ni reclamó en contra de su contenido.",
+ "unique_code": "86376c22e5b868dadd25251beb80d9051efc81ab069fa985c1e77960524e8a191f866dc0d3bd37653f8ed1e5347ec2eb",
+ "qr_text": "https://catalogo-vpfe-hab.dian.gov.co/document/searchqr?documentkey=86376c22e5b868dadd25251beb80d9051efc81ab069fa985c1e77960524e8a191f866dc0d3bd37653f8ed1e5347ec2eb"
+}

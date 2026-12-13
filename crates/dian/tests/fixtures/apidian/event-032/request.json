@@ -1,0 +1,12 @@
+{
+  "event_id": 3,
+  "base64_attacheddocument_name": "ad0900765432.xml",
+  "sendmail": false,
+  "issuer_party": {
+    "identification_number": "1020304050",
+    "first_name": "Ana",
+    "last_name": "Gómez",
+    "organization_department": "Compras",
+    "job_title": "Jefe de compras"
+  }
+}

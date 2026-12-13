@@ -1,0 +1,172 @@
+{
+  "number": 990000204,
+  "type_document_id": 1,
+  "date": "2026-12-11",
+  "time": "14:30:00",
+  "resolution_number": "18760000001",
+  "prefix": "SETP",
+  "notes": "Factura con entrega",
+  "sendmail": false,
+  "order_reference": {
+    "id_order": "OC-77",
+    "issue_date_order": "2026-12-01"
+  },
+  "customer": {
+    "identification_number": "900765432",
+    "dv": "6",
+    "name": "CLIENTE DEMO S.A.S.",
+    "phone": "3104567890",
+    "address": "CRA 45 # 10-20",
+    "email": "cliente@example.com",
+    "merchant_registration": "0000001",
+    "type_document_identification_id": 6,
+    "type_organization_id": 1,
+    "type_liability_id": 14,
+    "municipality_id": 820,
+    "type_regime_id": 1,
+    "postal_zone_code": "050001",
+    "type_liability_ids": [
+      7,
+      9
+    ]
+  },
+  "payment_form": {
+    "payment_form_id": 2,
+    "payment_method_id": 30,
+    "payment_due_date": "2027-01-10",
+    "duration_measure": "30"
+  },
+  "allowance_charges": [
+    {
+      "discount_id": 1,
+      "charge_indicator": false,
+      "allowance_charge_reason": "DESCUENTO GENERAL",
+      "amount": "5000.00",
+      "base_amount": "105000.00"
+    }
+  ],
+  "legal_monetary_totals": {
+    "line_extension_amount": "105000.00",
+    "tax_exclusive_amount": "105000.00",
+    "tax_inclusive_amount": "124950.00",
+    "allowance_total_amount": "5000.00",
+    "charge_total_amount": "0.00",
+    "payable_amount": "114950.00",
+    "pre_paid_amount": "5000.00"
+  },
+  "tax_totals": [
+    {
+      "tax_id": 1,
+      "tax_amount": "19950.00",
+      "percent": "19.00",
+      "taxable_amount": "105000.00"
+    }
+  ],
+  "with_holding_tax_total": [
+    {
+      "tax_id": 6,
+      "tax_amount": "2625.00",
+      "percent": "2.50",
+      "taxable_amount": "105000.00"
+    },
+    {
+      "tax_id": 5,
+      "tax_amount": "2992.50",
+      "percent": "15.00",
+      "taxable_amount": "19950.00"
+    }
+  ],
+  "invoice_lines": [
+    {
+      "unit_measure_id": 70,
+      "invoiced_quantity": "2",
+      "line_extension_amount": "100000.00",
+      "free_of_charge_indicator": false,
+      "allowance_charges": [
+        {
+          "charge_indicator": false,
+          "allowance_charge_reason": "DESCUENTO LINEA",
+          "amount": "0.00",
+          "base_amount": "100000.00"
+        }
+      ],
+      "tax_totals": [
+        {
+          "tax_id": 1,
+          "tax_amount": "19000.00",
+          "taxable_amount": "100000.00",
+          "percent": "19.00"
+        }
+      ],
+      "description": "PRODUCTO DE PRUEBA & <ESPECIAL>",
+      "notes": "Nota de linea",
+      "code": "P-001",
+      "type_item_identification_id": 4,
+      "price_amount": "50000.00",
+      "base_quantity": "1"
+    },
+    {
+      "unit_measure_id": 70,
+      "invoiced_quantity": "1",
+      "line_extension_amount": "5000.00",
+      "free_of_charge_indicator": true,
+      "tax_totals": [
+        {
+          "tax_id": 1,
+          "tax_amount": "950.00",
+          "taxable_amount": "5000.00",
+          "percent": "19.00"
+        }
+      ],
+      "description": "SERVICIO ADICIONAL",
+      "code": "S-002",
+      "type_item_identification_id": 4,
+      "price_amount": "5000.00",
+      "base_quantity": "1",
+      "reference_price_id": 1,
+      "type_generation_transmition_id": 1,
+      "start_date": "2026-12-01",
+      "brandname": "MARCA",
+      "modelname": "MODELO"
+    }
+  ],
+  "establishment_name": "SUCURSAL NORTE",
+  "establishment_address": "AV NORTE 100",
+  "establishment_phone": "6015550000",
+  "establishment_email": "norte@example.com",
+  "establishment_municipality": 1,
+  "actividadeconomica": "4711",
+  "additional_document_reference": {
+    "id": "REM-01",
+    "date": "2026-12-09",
+    "type_document_id": 1
+  },
+  "delivery": {
+    "address": "BODEGA 5",
+    "actual_delivery_date": "2026-12-11",
+    "municipality_id": 1,
+    "country_id": 46,
+    "language_id": 79
+  },
+  "deliveryparty": {
+    "identification_number": "1020304050",
+    "dv": "1",
+    "name": "TRANSPORTADOR PERSONA",
+    "phone": "3200000000",
+    "address": "CALLE 9",
+    "email": "transportador@example.com",
+    "merchant_registration": "0000002",
+    "type_document_identification_id": 3,
+    "type_organization_id": 2,
+    "type_liability_id": 117,
+    "municipality_id": 1,
+    "type_regime_id": 2
+  },
+  "prepaid_payment": {
+    "idpayment": "PRE-1",
+    "paidamount": "5000.00",
+    "receiveddate": "2026-12-05",
+    "paiddate": "2026-12-05",
+    "instructionid": "Abono"
+  }
+}

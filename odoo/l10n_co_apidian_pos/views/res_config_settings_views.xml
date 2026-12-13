@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.l10n_co_apidian_pos</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="point_of_sale.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='pos_localization_section']" position="after">
+                <block title="DIAN" id="l10n_co_apidian_pos_section" invisible="country_code != 'CO'">
+                    <setting id="l10n_co_apidian_pos_numbering" string="Electronic POS documents"
+                             help="Numbering authorized by the DIAN for the POS documents of this point of sale and their adjustment notes.">
+                        <div class="content-group">
+                            <div class="row mt16">
+                                <label for="pos_l10n_co_apidian_sequence_id" class="col-lg-3 o_light_label"/>
+                                <field name="pos_l10n_co_apidian_sequence_id"/>
+                            </div>
+                            <div class="row">
+                                <label for="pos_l10n_co_apidian_refund_sequence_id" class="col-lg-3 o_light_label"/>
+                                <field name="pos_l10n_co_apidian_refund_sequence_id"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting id="l10n_co_apidian_pos_software" string="POS software manufacturer" company_dependent="1"
+                             help="Manufacturer and software reported on every electronic POS document.">
+                        <div class="content-group">
+                            <div class="row mt16">
+                                <label for="l10n_co_apidian_software_manufacturer" class="col-lg-3 o_light_label"/>
+                                <field name="l10n_co_apidian_software_manufacturer"/>
+                            </div>
+                            <div class="row">
+                                <label for="l10n_co_apidian_software_business_name" class="col-lg-3 o_light_label"/>
+                                <field name="l10n_co_apidian_software_business_name"/>
+                            </div>
+                            <div class="row">
+                                <label for="l10n_co_apidian_software_nit" class="col-lg-3 o_light_label"/>
+                                <field name="l10n_co_apidian_software_nit"/>
+                            </div>
+                            <div class="row">
+                                <label for="l10n_co_apidian_software_name" class="col-lg-3 o_light_label"/>
+                                <field name="l10n_co_apidian_software_name"/>
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

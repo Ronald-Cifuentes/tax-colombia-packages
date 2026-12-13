@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AttachedDocument xmlns="urn:oasis:names:specification:ubl:schema:xsd:AttachedDocument-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ccts="urn:un:unece:uncefact:data:specification:CoreComponentTypeSchemaModule:2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#">
+  <ext:UBLExtensions>
+    <ext:UBLExtension>
+      <ext:ExtensionContent></ext:ExtensionContent>
+    </ext:UBLExtension>
+  </ext:UBLExtensions>
+  <cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID>Documentos adjuntos</cbc:CustomizationID>
+  <cbc:ProfileID>Factura Electrónica de Venta</cbc:ProfileID>
+  <cbc:ProfileExecutionID>2</cbc:ProfileExecutionID>
+  <cbc:ID>9c467d1ba5db3ffd1369c53333c7c2536ead194c24b4ccedfec3f53545bba1be22454d114df50564f64e69f8377f5954</cbc:ID>
+  <cbc:IssueDate>2026-12-11</cbc:IssueDate>
+  <cbc:IssueTime>12:29:57-05:00</cbc:IssueTime>
+  <cbc:DocumentType>Contenedor de Factura Electrónica</cbc:DocumentType>
+  <cbc:ParentDocumentID>SETF4</cbc:ParentDocumentID>
+  <cac:SenderParty>
+    <cac:PartyTaxScheme>
+      <cbc:RegistrationName>ORACLE TEST SAS</cbc:RegistrationName>
+      <cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="8" schemeName="31">900123456</cbc:CompanyID>
+      <cbc:TaxLevelCode listName="48">O-23</cbc:TaxLevelCode>
+      <cac:TaxScheme>
+        <cbc:ID>01</cbc:ID>
+        <cbc:Name>IVA</cbc:Name>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:SenderParty>
+  <cac:ReceiverParty>
+    <cac:PartyTaxScheme>
+      <cbc:RegistrationName>CLIENTE DEMO S.A.S.</cbc:RegistrationName>
+      <cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="6" schemeName="31" schemeVersionID="1">900765432</cbc:CompanyID>
+      <cbc:TaxLevelCode listName="48">O-23</cbc:TaxLevelCode>
+      <cac:TaxScheme>
+        <cbc:ID>01</cbc:ID>
+        <cbc:Name>IVA</cbc:Name>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:ReceiverParty>
+  <cac:Attachment>
+    <cac:ExternalReference>
+      <cbc:MimeCode>text/xml</cbc:MimeCode>
+      <cbc:EncodingCode>UTF-8</cbc:EncodingCode>
+      <cbc:Description><![CDATA[<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:sts="urn:dian:gov:co:facturaelectronica:Structures-2-1" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2     http://docs.oasis-open.org/ubl/os-UBL-2.1/xsd/maindoc/UBL-Invoice-2.1.xsd">
+  <ext:UBLExtensions>
+    <ext:UBLExtension>
+      <ext:ExtensionContent>
+        <sts:DianExtensions>
+          <sts:InvoiceSource>
+            <cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.1">CO</cbc:IdentificationCode>
+          </sts:InvoiceSource>
+          <sts:SoftwareProvider>
+            <sts:ProviderID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="8" schemeName="31">900123456</sts:ProviderID>
+            <sts:SoftwareID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">a3b1c2d4-0000-4000-8000-000000000001</sts:SoftwareID>
+          </sts:SoftwareProvider>
+          <sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">6115ed00f9b1f106e0274421c88d61ce4866ba7a335bbf46a8ef1285a691a631546981fb180c86fef763180c710a3387</sts:SoftwareSecurityCode>
+          <sts:AuthorizationProvider>
+            <sts:AuthorizationProviderID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="4" schemeName="31">800197268</sts:AuthorizationProviderID>
+          </sts:AuthorizationProvider>
+          <sts:QRCode>https://catalogo-vpfe-hab.dian.gov.co/document/searchqr?documentkey=9c467d1ba5db3ffd1369c53333c7c2536ead194c24b4ccedfec3f53545bba1be22454d114df50564f64e69f8377f5954</sts:QRCode>
+        </sts:DianExtensions>
+      </ext:ExtensionContent>
+    </ext:UBLExtension>
+    <ext:UBLExtension>
+      <ext:ExtensionContent><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="TORRESOFTWARE-351B224E6206E404E863D54DA114866607DFDC2E"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="REF-D8D499F1AB380088F664C9050B1CF4DD26E864E4" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>B++d10oK7Lkl0H6bNz5OTYaPAdWbHvfFbizeqpPs/6U=</ds:DigestValue></ds:Reference><ds:Reference URI="#KEY-INFO-426FCD3622D1E227CAC0E433F3DDA83A206A3BE3"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Z4tfZok+bMfUlg08517hLdcduS2tGf2DQOrSIQPckE8=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SIGNED-PROPS-29B6240CDECA4C1F39804FA0567D14C9CAE94B15"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>GqspxjC4OTdqPZp/Nnwfusft1/F1R6aefFE/1kPJrbs=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SIG-VALUE-075C5492C2F63E37FE6E82EC79087E9C231A4FCC">MB4ibBmR4KAGZhhzB0TEkds5PHUcZyEBYhujGmGljnQoWDOPdCotkaUuqixLu2BLsINVeqjt2qA3p+QK3jOwJ/1pyck4T07B8K9HNKS7R0S3RZa0+3gFJWGv9pknAgmX//2EcW1u0272LEykOk8G78yErNZDeoEfybzL01w+Moff0U+JzvE17EQckViQh3YIJptg8VQFsnTC1LFeL1pRUyps6iLwVxHG2EbrdRPxwJVWZA79N0NHhn2iFxNeFAtZWI5YG238MmN5VL1WHGs7eqkA0fwBkuusH5BLgSSoM8N8S/HM0WqiJrST4eHE4Y/+Tv4o8CPAjYXgQskMrfMKKg==</ds:SignatureValue><ds:KeyInfo Id="KEY-INFO-426FCD3622D1E227CAC0E433F3DDA83A206A3BE3"><ds:X509Data><ds:X509Certificate>MIIDQjCCAiqgAwIBAgIUb38RbBYDV/oDl7gS/x3Pv4ANvg4wDQYJKoZIhvcNAQELBQAwQTELMAkGA1UEBhMCQ08xGDAWBgNVBAoMD09yYWNsZSBUZXN0IFNBUzEYMBYGA1UEAwwPT1JBQ0xFIFRFU1QgU0FTMB4XDTI2MTIxMTE2MzUzOVoXDTM2MTIwODE2MzUzOVowQTELMAkGA1UEBhMCQ08xGDAWBgNVBAoMD09yYWNsZSBUZXN0IFNBUzEYMBYGA1UEAwwPT1JBQ0xFIFRFU1QgU0FTMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAilywnV5gImCSJ1puu7M/aaxTZxKqRq49jlAkbmLr6dJ2CsUfaGJ2tfNsM4+gpbTlkUJ4si0B8o4wqYgDL1V/VNGu6izN56azmiU/SRqVn0RL/OsICGT281Anxt5rsftWQkGNxsIrz/jcBF6HQWPKcg2p2EcuUPhvnJAphbN+VSlrjNDgGXH+DytIPb9RYVHAJ/ARtkkxBFeIwo99eUM9mhsi83RWD4g5yVxNEp1jmFwAdoIKg8qgU5JcRqlgcFDP5OlVPyiVsBLc41JxY3PsIT2r2i+4WeMdwM7AaPl3FAIHDmPo6rV52aEbgz0EFxb7XxB6HY63dUF2jKEf+3iLlwIDAQABozIwMDAdBgNVHQ4EFgQUx/gBjKyqGoh7yt2zK9jq/gnKbKIwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAJtM7ZverewH5L5BYxYSBlLOoQ0JHUQgMtJH6mOcl1xxcuRK+2ycRbEcfAXSNIFFnZ5Wf1Qfvcpk3h/kav/gHAITqfwhxAtrhbjbNlmH45+kpH+xDkpbk9yMtkhGzY72z+dl2PcYFogvHAT+tTkb7zY8cUPU+xVzmktrdolfKvMjSy0e7zoLtuycJKhpoX0Q9rvyVlnHERCN+a63DKuufXIJJvUNXiqMl4ysvIqpzBy7AjxfwcqlIHJO+MI3geHINRdZTiCCXlt56m+PLEza5IJY6//Ipjt+0I68uYTt9QtBO8HkzdEPGA+/7jIwzzHsR0pdqQjG/HGdWhVC7lHie/g==</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties Target="#TORRESOFTWARE-351B224E6206E404E863D54DA114866607DFDC2E"><xades:SignedProperties Id="SIGNED-PROPS-29B6240CDECA4C1F39804FA0567D14C9CAE94B15"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-11T12:29:56.619-05:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>ISKB3IBNa65T/QjF5X640L7Ax8EAfakq22q75MbjI2c=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=ORACLE TEST SAS,O=Oracle Test SAS,C=CO</ds:X509IssuerName><ds:X509SerialNumber>0x6F7F116C160357FA0397B812FF1DCFBF800DBE0E</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://facturaelectronica.dian.gov.co/politicadefirma/v2/politicadefirmav2.pdf</xades:Identifier></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>dMoMvtcG5aIzgYo0tIsSQeVJBDnUnfSOfBpxXrmor0Y=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>supplier</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ext:ExtensionContent>
+    </ext:UBLExtension>
+  </ext:UBLExtensions>
+  <cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID>10</cbc:CustomizationID>
+  <cbc:ProfileID>DIAN 2.1: Factura Electrónica de Venta</cbc:ProfileID>
+  <cbc:ProfileExecutionID>2</cbc:ProfileExecutionID>
+  <cbc:ID>SETF4</cbc:ID>
+  <cbc:UUID schemeID="2" schemeName="CUFE-SHA384">9c467d1ba5db3ffd1369c53333c7c2536ead194c24b4ccedfec3f53545bba1be22454d114df50564f64e69f8377f5954</cbc:UUID>
+  <cbc:IssueDate>2026-12-11</cbc:IssueDate>
+  <cbc:IssueTime>12:30:00-05:00</cbc:IssueTime>
+  <cbc:InvoiceTypeCode>04</cbc:InvoiceTypeCode>
+  <cbc:Note>Factura tipo 04 por inconvenientes DIAN</cbc:Note>
+  <cbc:DocumentCurrencyCode>COP</cbc:DocumentCurrencyCode>
+  <cbc:LineCountNumeric>1</cbc:LineCountNumeric>
+  <cac:AccountingSupplierParty>
+    <cbc:AdditionalAccountID>1</cbc:AdditionalAccountID>
+    <cac:Party>
+      <cac:PartyName>
+        <cbc:Name>ORACLE TEST SAS</cbc:Name>
+      </cac:PartyName>
+      <cac:PhysicalLocation>
+        <cac:Address>
+          <cbc:ID>63001</cbc:ID>
+          <cbc:CityName>Armenia</cbc:CityName>
+          <cbc:CountrySubentity>Quindío</cbc:CountrySubentity>
+          <cbc:CountrySubentityCode>63</cbc:CountrySubentityCode>
+          <cac:AddressLine>
+            <cbc:Line>
+                                                            CALLE 1 # 2-3
+                                                    </cbc:Line>
+          </cac:AddressLine>
+          <cac:Country>
+            <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+            <cbc:Name languageID="es">Colombia</cbc:Name>
+          </cac:Country>
+        </cac:Address>
+      </cac:PhysicalLocation>
+      <cac:PartyTaxScheme>
+        <cbc:RegistrationName>ORACLE TEST SAS</cbc:RegistrationName>
+        <cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="8" schemeName="31">900123456</cbc:CompanyID>
+        <cbc:TaxLevelCode listName="48">O-23</cbc:TaxLevelCode>
+        <cac:RegistrationAddress>
+          <cbc:ID>63001</cbc:ID>
+          <cbc:CityName>Armenia</cbc:CityName>
+          <cbc:CountrySubentity>Quindío</cbc:CountrySubentity>
+          <cbc:CountrySubentityCode>63</cbc:CountrySubentityCode>
+          <cac:AddressLine>
+            <cbc:Line>CALLE 1 # 2-3</cbc:Line>
+          </cac:AddressLine>
+          <cac:Country>
+            <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+            <cbc:Name languageID="es">Colombia</cbc:Name>
+          </cac:Country>
+        </cac:RegistrationAddress>
+        <cac:TaxScheme>
+          <cbc:ID>01</cbc:ID>
+          <cbc:Name>IVA</cbc:Name>
+        </cac:TaxScheme>
+      </cac:PartyTaxScheme>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>ORACLE TEST SAS</cbc:RegistrationName>
+        <cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="8" schemeName="31">900123456</cbc:CompanyID>
+        <cac:CorporateRegistrationScheme>
+          <cbc:ID>SETF</cbc:ID>
+          <cbc:Name>0000000-00</cbc:Name>
+        </cac:CorporateRegistrationScheme>
+      </cac:PartyLegalEntity>
+      <cac:Contact>
+        <cbc:Telephone>3001234567</cbc:Telephone>
+        <cbc:ElectronicMail>oracle@example.com</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty>
+    <cbc:AdditionalAccountID>1</cbc:AdditionalAccountID>
+    <cac:Party>
+      <cac:PartyName>
+        <cbc:Name>CLIENTE DEMO S.A.S.</cbc:Name>
+      </cac:PartyName>
+      <cac:PhysicalLocation>
+        <cac:Address>
+          <cbc:ID>63001</cbc:ID>
+          <cbc:CityName>Armenia</cbc:CityName>
+          <cbc:CountrySubentity>Quindío</cbc:CountrySubentity>
+          <cbc:CountrySubentityCode>63</cbc:CountrySubentityCode>
+          <cac:AddressLine>
+            <cbc:Line>
+                                                            CRA 45 # 10-20
+                                                    </cbc:Line>
+          </cac:AddressLine>
+          <cac:Country>
+            <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+            <cbc:Name languageID="es">Colombia</cbc:Name>
+          </cac:Country>
+        </cac:Address>
+      </cac:PhysicalLocation>
+      <cac:PartyTaxScheme>
+        <cbc:RegistrationName>CLIENTE DEMO S.A.S.</cbc:RegistrationName>
+        <cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="6" schemeName="31">900765432</cbc:CompanyID>
+        <cbc:TaxLevelCode listName="48">O-23</cbc:TaxLevelCode>
+        <cac:RegistrationAddress>
+          <cbc:ID>63001</cbc:ID>
+          <cbc:CityName>Armenia</cbc:CityName>
+          <cbc:CountrySubentity>Quindío</cbc:CountrySubentity>
+          <cbc:CountrySubentityCode>63</cbc:CountrySubentityCode>
+          <cac:AddressLine>
+            <cbc:Line>CRA 45 # 10-20</cbc:Line>
+          </cac:AddressLine>
+          <cac:Country>
+            <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+            <cbc:Name languageID="es">Colombia</cbc:Name>
+          </cac:Country>
+        </cac:RegistrationAddress>
+        <cac:TaxScheme>
+          <cbc:ID>01</cbc:ID>
+          <cbc:Name>IVA</cbc:Name>
+        </cac:TaxScheme>
+      </cac:PartyTaxScheme>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>CLIENTE DEMO S.A.S.</cbc:RegistrationName>
+        <cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="6" schemeName="31">900765432</cbc:CompanyID>
+        <cac:CorporateRegistrationScheme>
+          <cbc:Name>0000001</cbc:Name>
+        </cac:CorporateRegistrationScheme>
+      </cac:PartyLegalEntity>
+      <cac:Contact>
+        <cbc:Telephone>3104567890</cbc:Telephone>
+        <cbc:ElectronicMail>cliente@example.com</cbc:ElectronicMail>
+      </cac:Contact>
+    </cac:Party>
+  </cac:AccountingCustomerParty>
+  <cac:PaymentMeans>
+    <cbc:ID>1</cbc:ID>
+    <cbc:PaymentMeansCode>10</cbc:PaymentMeansCode>
+    <cbc:PaymentDueDate>2026-12-11</cbc:PaymentDueDate>
+    <cbc:PaymentID>0</cbc:PaymentID>
+  </cac:PaymentMeans>
+  <cac:PaymentTerms>
+    <cbc:ReferenceEventCode>1</cbc:ReferenceEventCode>
+    <cac:SettlementPeriod>
+      <cbc:DurationMeasure unitCode="DAY">0</cbc:DurationMeasure>
+    </cac:SettlementPeriod>
+  </cac:PaymentTerms>
+  <cac:TaxTotal>
+    <cbc:TaxAmount currencyID="COP">19000.00</cbc:TaxAmount>
+    <cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+    <cac:TaxSubtotal>
+      <cbc:TaxableAmount currencyID="COP">100000.00</cbc:TaxableAmount>
+      <cbc:TaxAmount currencyID="COP">19000.00</cbc:TaxAmount>
+      <cac:TaxCategory>
+        <cbc:Percent>19.00</cbc:Percent>
+        <cac:TaxScheme>
+          <cbc:ID>01</cbc:ID>
+          <cbc:Name>IVA</cbc:Name>
+        </cac:TaxScheme>
+      </cac:TaxCategory>
+    </cac:TaxSubtotal>
+  </cac:TaxTotal>
+  <cac:LegalMonetaryTotal>
+    <cbc:LineExtensionAmount currencyID="COP">100000.00</cbc:LineExtensionAmount>
+    <cbc:TaxExclusiveAmount currencyID="COP">100000.00</cbc:TaxExclusiveAmount>
+    <cbc:TaxInclusiveAmount currencyID="COP">119000.00</cbc:TaxInclusiveAmount>
+    <cbc:PayableAmount currencyID="COP">119000.00</cbc:PayableAmount>
+  </cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="94">1.000000</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="COP">100000.00</cbc:LineExtensionAmount>
+    <cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+    <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="COP">19000.00</cbc:TaxAmount>
+      <cbc:RoundingAmount currencyID="COP">0.00</cbc:RoundingAmount>
+      <cac:TaxSubtotal>
+        <cbc:TaxableAmount currencyID="COP">100000.00</cbc:TaxableAmount>
+        <cbc:TaxAmount currencyID="COP">19000.00</cbc:TaxAmount>
+        <cac:TaxCategory>
+          <cbc:Percent>19.00</cbc:Percent>
+          <cac:TaxScheme>
+            <cbc:ID>01</cbc:ID>
+            <cbc:Name>IVA</cbc:Name>
+          </cac:TaxScheme>
+        </cac:TaxCategory>
+      </cac:TaxSubtotal>
+    </cac:TaxTotal>
+    <cac:Item>
+      <cbc:Description>VENTA EN CONTINGENCIA DIAN</cbc:Description>
+      <cac:StandardItemIdentification>
+        <cbc:ID schemeID="999" schemeName="Estándar de adopción del contribuyente" schemeAgencyID="">T4-1</cbc:ID>
+      </cac:StandardItemIdentification>
+    </cac:Item>
+    <cac:Price>
+      <cbc:PriceAmount currencyID="COP">
+                100000.00
+            </cbc:PriceAmount>
+      <cbc:BaseQuantity unitCode="94">
+                1.000000
+            </cbc:BaseQuantity>
+    </cac:Price>
+  </cac:InvoiceLine>
+</Invoice>
+]]></cbc:Description>
+    </cac:ExternalReference>
+  </cac:Attachment>
+  <cac:ParentDocumentLineReference>
+    <cbc:LineID>1</cbc:LineID>
+    <cac:DocumentReference>
+      <cbc:ID>SETF4</cbc:ID>
+      <cbc:UUID schemeName="CUFE-SHA384">9c467d1ba5db3ffd1369c53333c7c2536ead194c24b4ccedfec3f53545bba1be22454d114df50564f64e69f8377f5954</cbc:UUID>
+      <cbc:IssueDate>2026-12-11</cbc:IssueDate>
+      <cbc:DocumentType>ApplicationResponse</cbc:DocumentType>
+      <cac:Attachment>
+        <cac:ExternalReference>
+          <cbc:MimeCode>text/xml</cbc:MimeCode>
+          <cbc:EncodingCode>UTF-8</cbc:EncodingCode>
+          <cbc:Description><![CDATA[<?xml version="1.0" encoding="utf-8" standalone="no"?><ApplicationResponse></ApplicationResponse>]]></cbc:Description>
+        </cac:ExternalReference>
+      </cac:Attachment>
+      <cac:ResultOfVerification>
+        <cbc:ValidatorID>Unidad Especial Dirección de Impuestos Y Aduanas Nacionales</cbc:ValidatorID>
+        <cbc:ValidationResultCode>02</cbc:ValidationResultCode>
+        <cbc:ValidationDate/>
+        <cbc:ValidationTime/>
+      </cac:ResultOfVerification>
+    </cac:DocumentReference>
+  </cac:ParentDocumentLineReference>
+</AttachedDocument>

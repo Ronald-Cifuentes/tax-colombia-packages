@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_move_form" model="ir.ui.view">
+        <field name="name">account.move.form.l10n_co_apidian</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header/button[@name='button_draft']" position="after">
+                <button name="action_l10n_co_apidian_send" type="object" string="Send to DIAN"
+                        invisible="state != 'posted' or l10n_co_apidian_role != 'issue' or l10n_co_apidian_state == 'accepted'"/>
+                <button name="action_l10n_co_apidian_status" type="object" string="DIAN Status"
+                        invisible="l10n_co_apidian_role != 'issue' or not l10n_co_apidian_cufe"/>
+                <button name="action_l10n_co_apidian_pdf" type="object" string="DIAN PDF"
+                        invisible="l10n_co_apidian_state != 'accepted' or not l10n_co_apidian_pdf_name"/>
+                <button name="action_l10n_co_apidian_email" type="object" string="Email through DIAN API"
+                        invisible="l10n_co_apidian_state != 'accepted'"/>
+                <button name="action_l10n_co_apidian_event" type="object" string="Acknowledge Receipt"
+                        context="{'l10n_co_apidian_event': '030'}"
+                        invisible="l10n_co_apidian_role != 'receive' or state != 'posted' or not l10n_co_apidian_cufe or l10n_co_apidian_event"/>
+                <button name="action_l10n_co_apidian_event" type="object" string="Goods Received"
+                        context="{'l10n_co_apidian_event': '032'}"
+                        invisible="l10n_co_apidian_role != 'receive' or l10n_co_apidian_event != '030'"/>
+                <button name="action_l10n_co_apidian_event" type="object" string="Accept"
+                        context="{'l10n_co_apidian_event': '033'}"
+                        invisible="l10n_co_apidian_role != 'receive' or l10n_co_apidian_event != '032'"/>
+                <button name="action_l10n_co_apidian_event" type="object" string="Claim"
+                        context="{'l10n_co_apidian_event': '031'}"
+                        invisible="l10n_co_apidian_role != 'receive' or l10n_co_apidian_event != '032' or not l10n_co_apidian_claim_reason"/>
+            </xpath>
+            <xpath expr="//page[@id='other_tab']" position="after">
+                <page id="l10n_co_apidian_tab" string="DIAN" name="l10n_co_apidian" invisible="not l10n_co_apidian_role">
+                    <group>
+                        <group>
+                            <field name="l10n_co_apidian_role" invisible="1"/>
+                            <field name="l10n_co_apidian_state"/>
+                            <field name="l10n_co_apidian_cufe" readonly="l10n_co_apidian_role == 'issue'"/>
+                            <field name="l10n_co_apidian_attachment_id" invisible="l10n_co_apidian_role != 'issue'"/>
+                            <field name="l10n_co_apidian_pdf_name" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="l10n_co_apidian_payment_means" invisible="l10n_co_apidian_role != 'issue'"/>
+                            <field name="l10n_co_apidian_credit_concept"
+                                   invisible="l10n_co_apidian_role != 'issue' or move_type not in ('out_refund', 'in_refund')"/>
+                            <field name="l10n_co_apidian_debit_concept" invisible="not debit_origin_id"/>
+                            <field name="l10n_co_apidian_event" invisible="l10n_co_apidian_role != 'receive'"/>
+                            <field name="l10n_co_apidian_claim_reason" invisible="l10n_co_apidian_role != 'receive'"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

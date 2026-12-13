@@ -1,0 +1,36 @@
+[package]
+name = "dian-test-credentials"
+description = "Test-only PKCS#12 keystores and X.509 chains derived from public seeds for DIAN signature tests; the keys are public, never use them in production"
+keywords = ["dian", "pkcs12", "x509", "testing", "fixtures"]
+categories = ["development-tools::testing", "cryptography"]
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true
+cbc = { version = "0.2.1", features = ["alloc", "block-padding"] }
+chacha20 = { version = "0.10.2", default-features = false, features = ["rng"] }
+const-oid = { version = "0.10.3", features = ["db"] }
+der = { version = "0.8.3", features = ["alloc", "derive", "oid"] }
+des = "0.9.0"
+getrandom.workspace = true
+hmac = "0.13.0"
+pkcs12 = { version = "0.2.0-rc.0", default-features = false, features = ["kdf"] }
+pkcs5 = { version = "0.8.1", features = ["alloc", "pbes2"] }
+rc2 = "0.9.0"
+rsa = { version = "0.10.0", default-features = false, features = ["std", "encoding", "pkcs1v15"] }
+serde_json.workspace = true
+sha1 = "0.11.0"
+sha2.workspace = true
+spki = { version = "0.8.1", features = ["alloc"] }
+x509-cert = { version = "0.3.1", default-features = false }
+
+[dev-dependencies]
+p12-keystore = "0.4.2"
+
+[lints]
+workspace = true

@@ -1,0 +1,13 @@
+id	name	code	code_rips
+1	Registro civil	11	RC
+2	Tarjeta de identidad	12	TI
+3	Cédula de ciudadanía	13	CC
+4	Tarjeta de extranjería	21	CN
+5	Cédula de extranjería	22	CE
+6	NIT	31	NI
+7	Pasaporte	41	PA
+8	Documento de identificación extranjero	42	DE
+9	NIT de otro país	50	NI
+10	NUIP *	91	
+11	PEP (Permiso Especial de Permanencia)	47	PE
+12	PPT (Permiso Protección Temporal)	48	PT
