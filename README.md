@@ -65,6 +65,12 @@ When a gate fails, the run stops with `service "<name>" didn't complete successf
 `docker compose --profile test logs <name>` shows what happened. One toolchain can run alone, for example
 `docker compose run --rm --no-deps rust`.
 
+Dependabot does not update the `node22`, `node24` and `node26` stages of the `Dockerfile`: it would move all three to
+the newest Node.js and drop the older ones from the smoke matrix. Bump each within its own major by hand, and add or
+remove a stage when a Node.js line enters or leaves LTS. It also skips TypeScript majors: with TypeScript 7,
+`ts-api-utils`, which `typescript-eslint` and `eslint-plugin-sonarjs` load, fails with `Cannot read properties of
+undefined (reading 'Intrinsic')` and ESLint stops.
+
 Images are rebuilt on every run, so the tests always see the current tree. The Cargo registry and target directory
 are kept in the `cargo-home` and `cargo-target` volumes between runs; `docker compose --profile test down -v` removes
 them along with everything else.
