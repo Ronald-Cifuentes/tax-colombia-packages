@@ -1,4 +1,6 @@
 mod support;
+#[path = "../../dian-signature/tests/xmlsec/mod.rs"]
+mod xmlsec;
 
 use dian_wasm::Failure;
 use dian_wasm::documents::invoice;
@@ -41,6 +43,17 @@ fn signed_invoice_verifies() {
     let signed = sign_document(&signing(&xml).to_string(), pkcs12()).expect("signed invoice");
     assert!(signed.contains("<xades:SigningTime>2026-12-11T10:15:30-05:00</xades:SigningTime>"));
     assert_eq!(verify_document(&signed), Ok(()));
+}
+
+#[test]
+fn invoices_signed_by_apidian_verify_as_xmlsec1_verifies_them() {
+    let signed =
+        include_str!("../../dian/tests/fixtures/apidian/attached-document/signed-document.xml");
+    assert_eq!(xmlsec::verify("apidian", signed), Ok(()));
+    assert_eq!(verify_document(signed), Ok(()));
+    let changed = signed.replacen("<cbc:ID>", "<cbc:ID>0", 1);
+    assert!(xmlsec::verify("apidian-changed", &changed).is_err());
+    assert!(verify_document(&changed).is_err());
 }
 
 #[test]

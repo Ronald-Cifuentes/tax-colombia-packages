@@ -8,6 +8,7 @@ use hayro::vello_cpu::color::palette::css::WHITE;
 use hayro::{PixmapSettings, RenderCache, RenderSettings, render};
 
 const DOTS_PER_INCH: f32 = 40.0;
+const CODE_DOTS_PER_INCH: f32 = 400.0;
 const POINTS_PER_INCH: f32 = 72.0;
 const INK: f64 = 0.5;
 const MAXIMUM_PAGES: usize = 9;
@@ -39,10 +40,10 @@ fn reference(path: &Path) -> Raster {
     }
 }
 
-fn rendered(pdf: Vec<u8>) -> Vec<Raster> {
+fn rendered<T>(pdf: Vec<u8>, dots_per_inch: f32, each: impl Fn(Raster) -> T) -> Vec<T> {
     let pdf = Pdf::new(pdf).expect("parsable pdf");
     let cache = RenderCache::new();
-    let scale = DOTS_PER_INCH / POINTS_PER_INCH;
+    let scale = dots_per_inch / POINTS_PER_INCH;
     let settings = PixmapSettings {
         x_scale: scale,
         y_scale: scale,
@@ -71,11 +72,11 @@ fn rendered(pdf: Vec<u8>) -> Vec<Raster> {
                         / 255.0
                 })
                 .collect();
-            Raster {
+            each(Raster {
                 width: usize::from(pixmap.width()),
                 height: usize::from(pixmap.height()),
                 gray,
-            }
+            })
         })
         .collect()
 }
@@ -123,8 +124,28 @@ fn cases() -> Vec<PathBuf> {
     cases
 }
 
-fn image(case: &Path, suffix: &str) -> Option<Vec<u8>> {
-    fs::read(case.with_extension(suffix)).ok()
+fn document(case: &Path) -> PrintableDocument {
+    let mut document: PrintableDocument =
+        serde_json::from_str(&fs::read_to_string(case).expect("case")).expect("document");
+    document.logo = fs::read(case.with_extension("logo.jpg")).ok();
+    document
+}
+
+fn decoded(raster: &Raster) -> Vec<String> {
+    let mut prepared =
+        rqrr::PreparedImage::prepare_from_greyscale(raster.width, raster.height, |column, row| {
+            if inked(raster, row, column) {
+                0
+            } else {
+                u8::MAX
+            }
+        });
+    prepared
+        .detect_grids()
+        .iter()
+        .filter_map(|grid| grid.decode().ok())
+        .map(|(_, text)| text)
+        .collect()
 }
 
 #[test]
@@ -133,10 +154,11 @@ fn every_template_matches_the_pdf_rendered_by_apidian() {
     assert_ne!(cases, Vec::<PathBuf>::new());
     let mut mismatches = Vec::new();
     for case in cases {
-        let mut document: PrintableDocument =
-            serde_json::from_str(&fs::read_to_string(&case).expect("case")).expect("document");
-        document.logo = image(&case, "logo.jpg");
-        let pages = rendered(dian_pdf::render(&document).expect("rendered pdf"));
+        let pages = rendered(
+            dian_pdf::render(&document(&case)).expect("rendered pdf"),
+            DOTS_PER_INCH,
+            |raster| raster,
+        );
         let name = case
             .file_stem()
             .expect("name")
@@ -166,4 +188,22 @@ fn every_template_matches_the_pdf_rendered_by_apidian() {
         }
     }
     assert!(mismatches.is_empty(), "{mismatches:#?}");
+}
+
+#[test]
+fn every_quick_response_code_decodes_to_the_text_of_its_document() {
+    for case in cases() {
+        let document = document(&case);
+        let texts = rendered(
+            dian_pdf::render(&document).expect("rendered pdf"),
+            CODE_DOTS_PER_INCH,
+            |raster| decoded(&raster),
+        )
+        .concat();
+        assert!(
+            !texts.is_empty() && texts.iter().all(|text| *text == document.qr_text),
+            "{}: {texts:?}",
+            case.display()
+        );
+    }
 }

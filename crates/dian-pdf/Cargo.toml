@@ -22,6 +22,7 @@ typst-pdf = "0.15.1"
 [dev-dependencies]
 hayro = { version = "0.10", default-features = false }
 png = "0.18"
+rqrr = { version = "0.11", default-features = false }
 
 [lints]
 workspace = true

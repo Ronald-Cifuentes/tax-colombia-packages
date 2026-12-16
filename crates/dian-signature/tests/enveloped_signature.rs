@@ -1,8 +1,11 @@
+mod xmlsec;
+
 use dian_signature::{
     Credentials, EnvelopedSignature, SignatureError, sign_document, verify_document,
 };
 
 const INVOICE: &str = include_str!("fixtures/documents/invoice.xml");
+const SIGNED_INVOICE: &str = include_str!("fixtures/documents/invoice.signed.xml");
 const PAYROLL: &str = include_str!("fixtures/documents/payroll.xml");
 const SIGNING_TIME: &str = "2026-12-11T10:20:30.123-05:00";
 const KEY_INFO_REFERENCE: &str = "<ds:Reference URI=\"#xmldsig-";
@@ -52,11 +55,22 @@ fn with_certificate(signed: &str, certificate: &str) -> String {
 #[test]
 fn signed_invoice_matches_the_xmlsec_verified_golden_and_verifies() {
     let signed = signed_invoice();
-    assert_eq!(
-        signed,
-        include_str!("fixtures/documents/invoice.signed.xml")
-    );
+    assert_eq!(signed, SIGNED_INVOICE);
     assert_eq!(verify_document(&signed), Ok(()));
+}
+
+#[test]
+fn xmlsec1_verifies_the_signed_goldens_and_rejects_a_changed_document() {
+    assert_eq!(xmlsec::verify("invoice", SIGNED_INVOICE), Ok(()));
+    assert_eq!(
+        xmlsec::verify(
+            "payroll",
+            include_str!("fixtures/documents/payroll.signed.xml")
+        ),
+        Ok(())
+    );
+    let changed = SIGNED_INVOICE.replacen("<cbc:ID>", "<cbc:ID>0", 1);
+    assert!(xmlsec::verify("changed", &changed).is_err());
 }
 
 #[test]

@@ -38,7 +38,7 @@ RUN ln -s /usr/local/lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
  && install -d -m 1777 artifacts
 COPY npm/package.json npm/package-lock.json npm/
 RUN apt-get update \
- && apt-get install --yes --no-install-recommends libxml2-utils=2.12.7+dfsg+really2.9.14-2.1+deb13u3 \
+ && apt-get install --yes --no-install-recommends libxml2-utils=2.12.7+dfsg+really2.9.14-2.1+deb13u3 xmlsec1=1.2.41-1+b1 \
  && npm ci --prefix npm --ignore-scripts --no-audit --no-fund \
  && npm/node_modules/.bin/playwright-core install --with-deps --only-shell chromium \
  && rm -rf /var/lib/apt/lists/* /tmp/* /tmp/.[!.]*
